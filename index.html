@@ -1,0 +1,2498 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0a2540">
+<meta name="description" content="دليل تفاعلي لمعايير ومؤشرات اعتماد مؤسسات وبرامج التعليم الفني والتقني والتدريب المهني الصادر عن الهيئة المصرية لضمان جودة التعليم والاعتماد (إتقان)">
+<title>معايير اعتماد التعليم الفني والتقني | إتقان</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Markazi+Text:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* ===== Design tokens ===== */
+  --ink-950:#071a2e;
+  --ink-900:#0a2540;
+  --ink-800:#0e3358;
+  --ink-700:#13456f;
+  --ink-600:#1a5a8c;
+  --gold-600:#b8860b;
+  --gold-500:#d4a017;
+  --gold-400:#e8b923;
+  --gold-300:#f3cc4e;
+  --emerald-600:#0d6b5e;
+  --emerald-500:#13836f;
+  --paper-0:#fffdf8;
+  --paper-50:#faf7ef;
+  --paper-100:#f4efe2;
+  --line-100:#e7e0cd;
+  --line-200:#d9cfb3;
+  --ink-text:#1c2a3a;
+  --ink-text-soft:#4a5a6b;
+  --ink-text-faint:#7c8a9a;
+  --shadow-sm:0 1px 3px rgba(10,37,64,.08);
+  --shadow-md:0 6px 20px rgba(10,37,64,.10);
+  --shadow-lg:0 16px 40px rgba(10,37,64,.16);
+  --shadow-gold:0 8px 24px rgba(184,134,11,.25);
+  --radius-sm:8px;
+  --radius-md:14px;
+  --radius-lg:20px;
+  --ff-display:'Markazi Text', 'Cairo', sans-serif;
+  --ff-body:'Cairo', sans-serif;
+  --container:1180px;
+  --header-h:0px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important;}
+}
+
+body{
+  font-family:var(--ff-body);
+  background:var(--paper-50);
+  color:var(--ink-text);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+  min-height:100vh;
+}
+
+body.dark{
+  --paper-0:#0c1a28;
+  --paper-50:#0a1622;
+  --paper-100:#102236;
+  --line-100:#1c3349;
+  --line-200:#23415c;
+  --ink-text:#eaf1f7;
+  --ink-text-soft:#aebdcd;
+  --ink-text-faint:#7e8fa1;
+}
+
+::selection{background:var(--gold-300);color:var(--ink-900);}
+
+a{color:inherit;}
+img{max-width:100%;display:block;}
+button{font-family:inherit;}
+
+/* ===================== Skip link ===================== */
+.skip-link{
+  position:fixed;top:-60px;right:14px;z-index:1000;
+  background:var(--gold-400);color:var(--ink-900);
+  padding:10px 18px;border-radius:0 0 10px 10px;font-weight:700;
+  transition:top .2s ease;
+}
+.skip-link:focus{top:0;}
+
+/* ===================== Top utility bar ===================== */
+.utility-bar{
+  background:var(--ink-950);
+  color:#cdd9e4;
+  font-size:.82rem;
+  padding:7px 20px;
+}
+.utility-bar-inner{
+  max-width:var(--container);margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+.utility-left{display:flex;align-items:center;gap:8px;opacity:.85;}
+.utility-right{display:flex;align-items:center;gap:6px;}
+.util-btn{
+  background:transparent;border:1px solid rgba(255,255,255,.18);color:#dce6ee;
+  border-radius:7px;padding:5px 10px;font-size:.78rem;cursor:pointer;
+  display:flex;align-items:center;gap:5px;transition:.2s;
+}
+.util-btn:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);}
+.util-btn svg{width:14px;height:14px;}
+
+/* ===================== Header ===================== */
+.header{
+  position:relative;
+  background:
+    radial-gradient(900px 420px at 15% -10%, rgba(212,160,23,.18), transparent 60%),
+    radial-gradient(700px 380px at 100% 0%, rgba(19,131,111,.16), transparent 55%),
+    linear-gradient(160deg, var(--ink-950) 0%, var(--ink-900) 45%, var(--ink-800) 100%);
+  color:#fff;
+  overflow:hidden;
+  padding:38px 20px 30px;
+}
+.header::before{
+  content:'';position:absolute;inset:0;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(212,160,23,.045) 0 2px, transparent 2px 38px),
+    repeating-linear-gradient(-45deg, rgba(212,160,23,.045) 0 2px, transparent 2px 38px);
+  pointer-events:none;
+}
+.header-inner{
+  position:relative;z-index:1;max-width:var(--container);margin:0 auto;
+  display:flex;align-items:center;gap:26px;flex-wrap:wrap;
+}
+.seal{
+  flex-shrink:0;width:96px;height:96px;border-radius:50%;
+  background:linear-gradient(150deg, var(--gold-400), var(--gold-600));
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:var(--shadow-gold), inset 0 0 0 3px rgba(255,255,255,.25);
+  position:relative;
+}
+.seal::after{
+  content:'';position:absolute;inset:-7px;border-radius:50%;
+  border:1.5px dashed rgba(212,160,23,.55);
+}
+.seal svg{width:48px;height:48px;color:var(--ink-950);}
+
+.header-text{flex:1;min-width:240px;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.78rem;letter-spacing:.04em;color:var(--gold-300);
+  font-weight:700;margin-bottom:10px;
+}
+.eyebrow .dot{width:5px;height:5px;border-radius:50%;background:var(--gold-400);}
+
+.header h1{
+  font-family:var(--ff-display);
+  font-size:clamp(1.7rem, 1.15rem + 2.3vw, 2.7rem);
+  font-weight:700;
+  line-height:1.25;
+  margin-bottom:10px;
+  text-shadow:0 2px 18px rgba(0,0,0,.25);
+}
+.header .subtitle{
+  font-size:clamp(.95rem, .87rem + .4vw, 1.18rem);
+  color:#dce8f0;font-weight:500;margin-bottom:16px;max-width:62ch;
+}
+.header-meta{display:flex;flex-wrap:wrap;gap:10px;}
+.meta-pill{
+  display:inline-flex;align-items:center;gap:7px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.16);
+  padding:7px 16px;border-radius:999px;font-size:.86rem;color:#e8eef3;
+  backdrop-filter:blur(6px);
+}
+.meta-pill strong{color:var(--gold-300);font-weight:700;}
+
+/* ===================== Stat strip ===================== */
+.stat-strip{
+  position:relative;z-index:1;max-width:var(--container);margin:26px auto 0;
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border-radius:var(--radius-lg);overflow:hidden;
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.14);
+  backdrop-filter:blur(8px);
+}
+.stat-item{
+  padding:18px 14px;text-align:center;
+  border-left:1px solid rgba(255,255,255,.12);
+}
+.stat-item:last-child{border-left:none;}
+.stat-num{
+  font-family:var(--ff-display);
+  font-size:clamp(1.4rem,1.1rem+1vw,2rem);font-weight:700;color:var(--gold-300);line-height:1;
+}
+.stat-label{font-size:.78rem;color:#cbd8e2;margin-top:6px;}
+
+/* ===================== Search ===================== */
+.search-zone{
+  position:sticky;top:0;z-index:50;
+  background:var(--paper-0);
+  border-bottom:1px solid var(--line-100);
+  box-shadow:var(--shadow-sm);
+}
+.search-inner{
+  max-width:var(--container);margin:0 auto;padding:14px 20px;
+  display:flex;gap:12px;align-items:center;flex-wrap:wrap;
+}
+.search-box{
+  flex:1;min-width:220px;position:relative;display:flex;align-items:center;
+}
+.search-box svg.icon-search{
+  position:absolute;right:16px;width:19px;height:19px;color:var(--ink-text-faint);pointer-events:none;
+}
+.search-box input{
+  width:100%;padding:13px 46px 13px 42px;border-radius:12px;
+  border:1.5px solid var(--line-200);background:var(--paper-50);
+  font-family:var(--ff-body);font-size:.98rem;color:var(--ink-text);
+  transition:.2s;
+}
+.search-box input:focus{
+  outline:none;border-color:var(--ink-700);background:var(--paper-0);
+  box-shadow:0 0 0 4px rgba(19,69,111,.1);
+}
+.search-clear{
+  position:absolute;left:10px;width:26px;height:26px;border-radius:50%;
+  border:none;background:var(--line-100);color:var(--ink-text-soft);
+  cursor:pointer;display:none;align-items:center;justify-content:center;font-size:.95rem;
+  transition:.15s;
+}
+.search-clear:hover{background:var(--line-200);}
+.search-clear.show{display:flex;}
+.search-count{
+  font-size:.85rem;color:var(--ink-text-soft);white-space:nowrap;padding:0 4px;
+  min-width:max-content;
+}
+.search-count strong{color:var(--ink-700);}
+
+mark.hit{
+  background:var(--gold-300);color:var(--ink-950);
+  border-radius:3px;padding:0 2px;
+  box-shadow:0 0 0 1px rgba(184,134,11,.3);
+}
+.no-results{
+  text-align:center;padding:60px 20px;color:var(--ink-text-soft);
+}
+.no-results .ill{font-size:3rem;margin-bottom:14px;}
+.is-search-hidden{display:none !important;}
+
+/* ===================== Navigation Tabs ===================== */
+.nav-tabs-wrap{
+  background:var(--paper-0);
+  border-bottom:1px solid var(--line-100);
+}
+.nav-tabs{
+  max-width:var(--container);margin:0 auto;padding:14px 20px 0;
+  display:flex;gap:8px;flex-wrap:wrap;
+}
+.nav-tab{
+  appearance:none;border:none;background:transparent;cursor:pointer;
+  font-family:var(--ff-body);
+  padding:13px 22px;border-radius:12px 12px 0 0;
+  font-weight:700;font-size:1rem;color:var(--ink-text-soft);
+  display:flex;align-items:center;gap:10px;
+  position:relative;transition:.2s;
+  border-bottom:3px solid transparent;
+}
+.nav-tab .tab-icon{
+  width:22px;height:22px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+}
+.nav-tab .tab-icon svg{width:20px;height:20px;}
+.nav-tab .tab-count{
+  background:var(--line-100);color:var(--ink-text-soft);
+  font-size:.72rem;font-weight:800;padding:1px 8px;border-radius:999px;
+}
+.nav-tab:hover{color:var(--ink-800);background:var(--paper-100);}
+.nav-tab.active{
+  color:var(--ink-900);border-bottom-color:var(--gold-500);
+  background:linear-gradient(180deg, var(--paper-100), var(--paper-0));
+}
+.nav-tab.active .tab-count{background:var(--gold-400);color:var(--ink-950);}
+
+/* ===================== Layout ===================== */
+.page-layout{
+  max-width:var(--container);margin:0 auto;padding:28px 20px 60px;
+  display:grid;grid-template-columns:260px 1fr;gap:28px;
+  align-items:start;
+}
+.toc-col{position:sticky;top:78px;}
+.toc-card{
+  background:var(--paper-0);border:1px solid var(--line-100);
+  border-radius:var(--radius-md);padding:18px;box-shadow:var(--shadow-sm);
+  max-height:calc(100vh - 100px);overflow-y:auto;
+}
+.toc-title{
+  font-size:.78rem;font-weight:800;color:var(--ink-text-faint);
+  letter-spacing:.04em;margin-bottom:12px;padding-right:4px;
+}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:2px;}
+.toc-link{
+  display:flex;align-items:center;gap:10px;
+  padding:9px 10px;border-radius:8px;font-size:.88rem;
+  color:var(--ink-text-soft);text-decoration:none;cursor:pointer;
+  border-right:3px solid transparent;transition:.15s;
+  line-height:1.5;
+}
+.toc-link:hover{background:var(--paper-100);color:var(--ink-800);}
+.toc-link.active{
+  background:var(--paper-100);color:var(--ink-900);font-weight:700;
+  border-right-color:var(--gold-500);
+}
+.toc-num{
+  flex-shrink:0;width:22px;height:22px;border-radius:50%;
+  background:var(--line-100);color:var(--ink-text-soft);
+  font-size:.72rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+}
+.toc-link.active .toc-num{background:var(--gold-400);color:var(--ink-950);}
+
+.content-col{min-width:0;}
+
+.section{display:none;}
+.section.active{display:block;animation:fadeIn .45s ease;}
+
+/* ===================== Accordion (chapters) ===================== */
+.accordion-item{
+  background:var(--paper-0);
+  margin-bottom:14px;border-radius:var(--radius-md);
+  box-shadow:var(--shadow-sm);overflow:hidden;
+  border:1px solid var(--line-100);
+  transition:box-shadow .25s ease, transform .25s ease;
+  scroll-margin-top:140px;
+}
+.accordion-item:hover{box-shadow:var(--shadow-md);}
+
+.accordion-header{
+  padding:20px 22px;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+  background:transparent;transition:.2s;
+  border-right:5px solid var(--gold-400);
+}
+.accordion-header:hover{background:var(--paper-50);}
+.accordion-header.active{
+  background:linear-gradient(135deg, var(--ink-900), var(--ink-700));
+  color:#fff;border-right-color:var(--gold-400);
+}
+.accordion-title{
+  font-size:clamp(1rem,.93rem+.3vw,1.18rem);
+  font-weight:700;display:flex;align-items:center;gap:14px;min-width:0;
+}
+.accordion-title span:last-child{
+  overflow-wrap:break-word;
+}
+.accordion-number{
+  background:var(--gold-400);color:var(--ink-950);
+  width:38px;height:38px;border-radius:50%;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:900;font-size:1.02rem;
+}
+.accordion-header.active .accordion-number{background:#fff;color:var(--ink-900);}
+
+.arrow{
+  width:34px;height:34px;border-radius:50%;flex-shrink:0;
+  background:var(--paper-100);
+  display:flex;align-items:center;justify-content:center;
+  transition:transform .35s ease, background .2s ease;
+}
+.accordion-header.active .arrow{background:rgba(255,255,255,.18);transform:rotate(180deg);}
+.arrow svg{width:17px;height:17px;fill:var(--ink-800);transition:fill .2s;}
+.accordion-header.active .arrow svg{fill:var(--gold-300);}
+
+.accordion-content{
+  max-height:0;overflow:hidden;
+  transition:max-height .5s cubic-bezier(.4,0,.2,1);
+  background:var(--paper-50);
+}
+.accordion-content-inner{padding:28px 26px;}
+
+.content-section{margin-bottom:24px;}
+.content-section:last-child{margin-bottom:0;}
+.content-section h3{
+  color:var(--ink-900);font-size:1.12rem;margin-bottom:13px;
+  padding-right:14px;border-right:4px solid var(--gold-500);font-weight:800;
+}
+.content-section p{
+  color:var(--ink-text-soft);font-size:1.02rem;line-height:2.05;
+  text-align:justify;margin-bottom:12px;
+}
+.content-section ul{list-style:none;}
+.content-section ul li{
+  padding:11px 22px 11px 0;position:relative;color:var(--ink-text-soft);
+  border-bottom:1px dashed var(--line-100);font-size:.99rem;line-height:1.85;
+}
+.content-section ul li:last-child{border-bottom:none;}
+.content-section ul li::before{
+  content:'◆';color:var(--gold-500);position:absolute;right:0;top:11px;font-size:.78rem;
+}
+
+/* ===================== Sub-accordion (standards) ===================== */
+.sub-accordion{
+  background:var(--paper-0);margin:12px 0;border-radius:var(--radius-sm);
+  border:1px solid var(--line-100);overflow:hidden;
+  scroll-margin-top:140px;
+}
+.sub-accordion-header{
+  padding:16px 20px;cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:12px;background:var(--paper-100);
+  transition:.2s;font-weight:700;color:var(--ink-900);font-size:1.04rem;
+}
+.sub-accordion-header:hover{background:var(--line-100);}
+.sub-accordion-header.active{background:var(--ink-900);color:#fff;}
+.sub-accordion-header.active .arrow{background:rgba(255,255,255,.16);}
+.sub-accordion-header.active .arrow svg{fill:var(--gold-300);}
+.sub-accordion-content{max-height:0;overflow:hidden;transition:max-height .4s ease;}
+.sub-accordion-content-inner{padding:20px 22px;}
+
+.indicator{
+  background:var(--paper-0);padding:14px 18px;margin-bottom:9px;
+  border-radius:var(--radius-sm);border-right:4px solid var(--gold-500);
+  font-size:.99rem;color:var(--ink-text);line-height:1.85;
+  box-shadow:var(--shadow-sm);transition:.2s;border:1px solid var(--line-100);
+  border-right-width:4px;border-right-color:var(--gold-500);
+}
+.indicator:hover{box-shadow:var(--shadow-md);transform:translateX(-3px);}
+
+.indicator-number{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:var(--ink-900);color:#fff;
+  padding:3px 11px;border-radius:14px;font-size:.78rem;font-weight:800;
+  margin-left:10px;min-width:38px;
+}
+
+/* ===================== Standards summary cards ===================== */
+.standards-summary{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:13px;margin:22px 0;
+}
+.standard-card{
+  background:linear-gradient(150deg, var(--ink-900), var(--ink-700));
+  color:#fff;padding:20px 18px;border-radius:var(--radius-md);
+  text-align:center;box-shadow:var(--shadow-md);
+  transition:transform .25s ease, box-shadow .25s ease;
+  cursor:pointer;border:1px solid rgba(255,255,255,.08);
+}
+.standard-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.standard-card .icon{width:34px;height:34px;margin:0 auto 10px;color:var(--gold-300);}
+.standard-card .icon svg{width:100%;height:100%;}
+.standard-card .name{font-size:.98rem;font-weight:700;margin-bottom:10px;min-height:2.6em;}
+.standard-card .count{
+  background:var(--gold-400);color:var(--ink-950);
+  padding:4px 14px;border-radius:999px;font-weight:800;
+  display:inline-block;font-size:.86rem;
+}
+
+/* ===================== Table ===================== */
+.table-scroll{width:100%;overflow-x:auto;border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);}
+.performance-table{
+  width:100%;min-width:560px;border-collapse:collapse;margin:14px 0;
+  background:var(--paper-0);border-radius:var(--radius-sm);overflow:hidden;
+}
+.performance-table th{
+  background:var(--ink-900);color:#fff;padding:13px 16px;text-align:right;font-weight:700;
+  font-size:.92rem;white-space:nowrap;
+}
+.performance-table td{
+  padding:13px 16px;border-bottom:1px solid var(--line-100);
+  color:var(--ink-text-soft);vertical-align:top;line-height:1.85;font-size:.94rem;
+}
+.performance-table tr:nth-child(even) td{background:var(--paper-50);}
+.performance-table tr:hover td{background:var(--paper-100);}
+
+/* ===================== Term cards ===================== */
+.term-card{
+  background:var(--paper-0);padding:16px 20px;margin-bottom:11px;
+  border-radius:var(--radius-sm);border-right:4px solid var(--gold-500);
+  box-shadow:var(--shadow-sm);transition:.2s;border:1px solid var(--line-100);
+  border-right-width:4px;border-right-color:var(--gold-500);
+}
+.term-card:hover{box-shadow:var(--shadow-md);transform:translateX(-3px);}
+.term-title{
+  color:var(--ink-900);font-weight:800;font-size:1.06rem;margin-bottom:7px;
+  display:flex;align-items:center;gap:10px;
+}
+.term-number{
+  background:var(--ink-900);color:#fff;width:28px;height:28px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:.8rem;
+  font-weight:800;flex-shrink:0;
+}
+.term-definition{color:var(--ink-text-soft);line-height:1.85;font-size:.96rem;text-align:justify;}
+
+/* ===================== Back to top ===================== */
+.back-to-top{
+  position:fixed;bottom:24px;left:24px;z-index:60;
+  width:48px;height:48px;border-radius:50%;
+  background:var(--ink-900);color:var(--gold-300);border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transform:translateY(10px);
+  transition:opacity .25s ease, transform .25s ease, background .2s;
+}
+.back-to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.back-to-top:hover{background:var(--ink-700);}
+.back-to-top svg{width:20px;height:20px;}
+
+/* ===================== Footer ===================== */
+.footer{
+  background:linear-gradient(160deg, var(--ink-950), var(--ink-900));
+  color:#cbd8e2;text-align:center;padding:40px 20px 30px;
+  border-top:3px solid var(--gold-400);
+}
+.footer-seal{
+  width:46px;height:46px;border-radius:50%;margin:0 auto 16px;
+  background:linear-gradient(150deg, var(--gold-400), var(--gold-600));
+  display:flex;align-items:center;justify-content:center;
+}
+.footer-seal svg{width:24px;height:24px;color:var(--ink-950);}
+.footer p{margin:5px 0;opacity:.92;font-size:.94rem;}
+.footer .footer-org{font-weight:700;color:#fff;font-size:1.02rem;}
+.footer .footer-fine{margin-top:14px;font-size:.82rem;opacity:.65;}
+
+/* ===================== Mobile TOC drawer ===================== */
+.toc-fab{
+  display:none;position:fixed;bottom:24px;right:24px;z-index:60;
+  width:52px;height:52px;border-radius:50%;
+  background:var(--gold-400);color:var(--ink-950);border:none;cursor:pointer;
+  align-items:center;justify-content:center;box-shadow:var(--shadow-gold);
+}
+.toc-fab svg{width:22px;height:22px;}
+
+.toc-overlay{
+  display:none;position:fixed;inset:0;background:rgba(7,26,46,.55);z-index:90;
+  backdrop-filter:blur(2px);
+}
+.toc-overlay.show{display:block;}
+.toc-drawer{
+  position:fixed;top:0;bottom:0;right:0;width:84%;max-width:340px;
+  background:var(--paper-0);z-index:91;
+  transform:translateX(100%);transition:transform .3s ease;
+  padding:20px;overflow-y:auto;box-shadow:var(--shadow-lg);
+}
+.toc-drawer.show{transform:translateX(0);}
+.toc-drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;}
+.toc-drawer-close{
+  width:34px;height:34px;border-radius:50%;border:none;background:var(--paper-100);
+  color:var(--ink-text-soft);cursor:pointer;display:flex;align-items:center;justify-content:center;
+}
+
+/* ===================== Animations ===================== */
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+.accordion-item{animation:fadeIn .5s ease forwards;}
+
+/* ===================== Responsive ===================== */
+@media (max-width:980px){
+  .page-layout{grid-template-columns:1fr;}
+  .toc-col{display:none;}
+  .toc-fab{display:flex;}
+}
+
+@media (max-width:768px){
+  .header{padding:28px 16px 24px;}
+  .header-inner{gap:16px;}
+  .seal{width:72px;height:72px;}
+  .seal svg{width:36px;height:36px;}
+  .stat-strip{grid-template-columns:repeat(2,1fr);}
+  .stat-item:nth-child(2){border-left:none;}
+  .stat-item:nth-child(odd){border-left:1px solid rgba(255,255,255,.12);}
+  .search-inner{padding:12px 16px;}
+  .nav-tabs{padding:10px 16px 0;gap:6px;}
+  .nav-tab{padding:11px 14px;font-size:.88rem;}
+  .nav-tab .tab-icon{width:18px;height:18px;}
+  .nav-tab .tab-icon svg{width:16px;height:16px;}
+  .page-layout{padding:18px 14px 50px;}
+  .accordion-header{padding:15px 16px;}
+  .accordion-content-inner{padding:18px 16px;}
+  .accordion-number{width:32px;height:32px;font-size:.92rem;}
+  .accordion-title{gap:10px;}
+  .sub-accordion-header{padding:14px 16px;font-size:.96rem;}
+  .sub-accordion-content-inner{padding:16px 14px;}
+  .back-to-top{bottom:88px;left:16px;width:44px;height:44px;}
+  .toc-fab{bottom:24px;right:16px;}
+}
+
+@media (max-width:480px){
+  .header h1{font-size:1.4rem;}
+  .meta-pill{font-size:.76rem;padding:6px 12px;}
+  .standards-summary{grid-template-columns:1fr 1fr;}
+  .standard-card{padding:15px 10px;}
+  .standard-card .name{font-size:.85rem;min-height:2.4em;}
+  .utility-left{display:none;}
+  .utility-bar-inner{justify-content:flex-end;}
+}
+
+@media print{
+  .utility-bar,.search-zone,.nav-tabs-wrap,.toc-col,.back-to-top,.toc-fab,.skip-link{display:none !important;}
+  .accordion-content{max-height:none !important;}
+  .page-layout{display:block;padding:0;}
+  .accordion-header{background:var(--ink-900) !important;color:#fff !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{background:#fff;}
+}
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+<!-- Utility bar -->
+<div class="utility-bar">
+  <div class="utility-bar-inner">
+    <div class="utility-left">
+      <span>الجمهورية العربية مصر · الهيئة المصرية لضمان جودة التعليم والاعتماد</span>
+    </div>
+    <div class="utility-right">
+      <button class="util-btn" id="darkToggle" type="button" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="currentColor" id="darkIcon"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1Z"/></svg>
+        <span id="darkLabel">الوضع الليلي</span>
+      </button>
+      <button class="util-btn" id="printBtn" type="button">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3Zm-3 11H8v-5h8v5Zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1Zm-1-9H6v4h12V3Z"/></svg>
+        <span>طباعة</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="header-inner">
+    <div class="seal" aria-hidden="true">
+<img src="./logo.jpg" style="width: 100%; height: 100%;border-radius: 50% ;" alt="logo">    </div>
+    <div class="header-text">
+      <div class="eyebrow"><span class="dot"></span>دليل تفاعلي · الإصدار الأول</div>
+      <h1>معايير اعتماد التعليم الفني والتقني</h1>
+      <p class="subtitle">الهيئة المصرية لضمان جودة التعليم والاعتماد في التعليم الفني والتقني والتدريب المهني (إتقان)</p>
+      <div class="header-meta">
+        <span class="meta-pill">📅 <strong>2026م</strong> / 1447هـ</span>
+        <span class="meta-pill">📜 القرار الجمهوري رقم <strong>160</strong> لسنة 2022</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="stat-strip">
+    <div class="stat-item"><div class="stat-num">8</div><div class="stat-label">معايير المؤسسات</div></div>
+    <div class="stat-item"><div class="stat-num">40</div><div class="stat-label">مؤشرات المؤسسات</div></div>
+    <div class="stat-item"><div class="stat-num">4</div><div class="stat-label">معايير البرامج</div></div>
+    <div class="stat-item"><div class="stat-num">25</div><div class="stat-label">مؤشر البرامج</div></div>
+  </div>
+</header>
+
+<!-- Search -->
+<div class="search-zone">
+  <div class="search-inner">
+    <div class="search-box">
+      <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" id="searchInput" placeholder="ابحث في المعايير والمؤشرات والمصطلحات..." autocomplete="off">
+      <button class="search-clear" id="searchClear" type="button" aria-label="مسح البحث">✕</button>
+    </div>
+    <div class="search-count" id="searchCount"></div>
+  </div>
+</div>
+
+<!-- Navigation Tabs -->
+<div class="nav-tabs-wrap">
+  <nav class="nav-tabs" aria-label="أقسام الدليل">
+    <button class="nav-tab active" data-section="institutions" type="button">
+      <span class="tab-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 2 9v2h20V9L12 3Zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-2v7H9v-7H7Z"/></svg></span>
+      <span>معايير الاعتماد المؤسسي</span>
+      <span class="tab-count">8 معايير</span>
+    </button>
+    <button class="nav-tab" data-section="programs" type="button">
+      <span class="tab-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3Zm0 13.5L3.74 12 12 7.5 20.26 12 12 16.5ZM5 13.18v4.34c0 .67.36 1.29.95 1.62L12 22.5l6.05-3.36c.59-.33.95-.95.95-1.62v-4.34l-7 3.82-7-3.82Z"/></svg></span>
+      <span>معايير الاعتماد البرامجي</span>
+      <span class="tab-count">4 معايير</span>
+    </button>
+  </nav>
+</div>
+
+<div class="page-layout">
+  <!-- Sidebar TOC -->
+  <aside class="toc-col">
+    <div class="toc-card">
+      <div class="toc-title" id="tocTitleLabel">محتويات قسم المؤسسات</div>
+      <ul class="toc-list" id="tocList"></ul>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="content-col" id="main-content">
+
+        <!-- ==================== قسم المؤسسات ==================== -->
+        <div id="institutions" class="section active">
+
+            <!-- المقدمة -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">0</span>
+                        <span>المقدمة</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <p>إن بناء منظومة متكاملة لضمان الجودة والاعتماد لمؤسسات وبرامج التعليم الفني والتقني والتدريب المهني يمثل حجر الأساس وأوزان العدالة في ضمان جودة التعليم الفني والتقني، في ظل ما نشهده في الآونة الأخيرة من اهتمام الدولة بمنظومة التعليم الفني والتقني والتدريب المهني، منذ انطلاقها في بناء التنمية المستدامة، والتي شملت تحديث الموارد التعليمية والبنية في المؤسسات، والتوسع في التنوع، وتلبية احتياجات سوق العمل المتغيرة، وتعزيز مشاركة القطاع الخاص، وتحقيق رؤية مصر 2030.</p>
+                            <p>وقد أصدر القرار الجمهوري رقم (160) لسنة 2022م بإنشاء الهيئة المصرية لضمان جودة التعليم والاعتماد في التعليم الفني والتقني والتدريب المهني (ناقتإ)، وقد قامت الهيئة في ضوء التكليفات المنوطة بها بوضع معايير اعتماد مؤسسات التعليم الفني والتقني، وذلك بالاستعانة بالخبراء المتميزين وأصحاب المصلحة والمعنيين، وبما يتوافق مع التوجهات العالمية في مجال الجودة في التعليم، والتجارب الدولية، ومعايير الجودة في التعليم الفني والتقني.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الفصل الأول -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">1</span>
+                        <span>الفصل الأول: الهيئة المصرية لضمان جودة التعليم والاعتماد (ناقتإ)</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <h3>1-1: تعريف بالهيئة</h3>
+                            <p>أُنشئت الهيئة المصرية لضمان جودة التعليم والاعتماد في التعليم الفني والتقني والتدريب المهني (ناقتإ) بعد صدور القرار الجمهوري (11) أكتوبر 2022م بإصدار القانون رقم (160) لسنة 2022م، بهدف وجود كيان مستقل، ذي شخصية اعتبارية عامة، يتبع رئيس مجلس الوزراء، ويسهم في رفع جودة منظومة التعليم بما يتوافق مع معايير الاعتماد للمؤسسات والبرامج من التعليم الفني والتقني والتدريب المهني، بما يخدم سياسات وخطط التنمية المستدامة للدولة، ومتطلبات أسواق العمل، وذلك فيما يخص المؤسسات الآتية:</p>
+                            <ul>
+                                <li>مؤسسات التعليم الفني بمختلف أنواعها وتخصصاتها ومراحلها.</li>
+                                <li>مؤسسات التعليم التقني (فوق المتوسط) من معاهد وكليات (تقنية).</li>
+                                <li>مراكز التدريب المهني النظامية وغير النظامية.</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>2-1: رؤية الهيئة</h3>
+                            <p>تسعى الهيئة إلى أن تكون هيئة رائدة على المستوى المحلي والدولي كهيئة اعتماد متميزة لمؤسسات وبرامج التعليم الفني والتقني والتدريب المهني في ضمان الجودة، في إطار شراكات مؤثرة في تطوير التعليم في مصر.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>3-1: رسالة الهيئة</h3>
+                            <p>ضمان بناء وتطوير منظومة متكاملة للجودة لمؤسسات وبرامج التعليم الفني والتقني والتدريب المهني وفق معايير وطنية محددة وواضحة تتوافق مع المواصفات القياسية الدولية، ومراعاةً للسياق المحلي والدولي، بما يخدم سياسات وخطط التنمية الوطنية في الجمهورية العربية الجديدة المستدامة، وفي إطار رؤية مصر 2030.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>4-1: أهداف الهيئة</h3>
+                            <ul>
+                                <li>نشر ثقافة الجودة.</li>
+                                <li>وضع معايير ومؤشرات لاعتماد المؤسسات والبرامج التعليمية في التعليم (التقني، والفني، والتقني والتدريب المهني).</li>
+                                <li>دعم القدرات التعليمية والتربوية على التقييم الذاتي.</li>
+                                <li>رفع جودة منظومة التعليم الفني (التقني، والتدريب المهني) من مؤسسات وبرامج.</li>
+                                <li>تطبيق معايير ومؤشرات الاعتماد على مؤسسات التعليم (التقني، والفني، والتقني والتدريب المهني) للتقييم الشامل.</li>
+                                <li>توثيق الثقة في جودة مخرجات العملية التعليمية والتربوية على المستوى المحلي والدولي.</li>
+                                <li>وضع معايير وآليات التقويم اللازمة لطرق قياس جودة البرامج التعليمية في التعليم (التقني، والتدريب المهني).</li>
+                                <li>وضع منظومة لقياس جودة البرامج التعليمية في التعليم (التقني، والتدريب المهني) ومتابعتها بشكل دوري لضمان توافقها مع المعايير الدولية.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الفصل الثاني -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">2</span>
+                        <span>الفصل الثاني: الاعتماد المؤسسي</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <h3>1-2: مفهوم الاعتماد المؤسسي</h3>
+                            <p>الاعتماد المؤسسي هو قرار من الهيئة يفيد باستيفاء المؤسسة التعليمية لمعايير الجودة التي يحددها هذا الدليل، ويتطلب ذلك أن تقوم المؤسسة بتطبيق مبادئ وفلسفة الجودة في جميع العمليات التي تقوم بها المؤسسة؛ من خلال تطبيق معايير شاملة للعمل، وتطبيق نظام مسؤولية المتعلم، وتطبيق نظام جمع البيانات والمعلومات وتوثيقها بشكل منظم، والعمل بالمشاركة، وتيسير السبل، والتوظيف الأمثل للموارد، والحفاظ على البنية التحتية، وتحسين الموارد المادية والبشرية، بما يضمن توظيف الخريج في المجتمع محلياً ودولياً.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>2-2: أهداف الاعتماد المؤسسي</h3>
+                            <ul>
+                                <li>تشجيع المؤسسات التعليمية على إجراء تحسينات على مستوى جميع مكونات العملية التعليمية، وعلى مستوى المخرجات، بما يدفعها للعمل على تحسين أدائها في إطار تحسين مستمر ومنظم يخلق روح التنافس بين المؤسسات التعليمية.</li>
+                                <li>تشجيع المؤسسات على رفع مستوى الممارسات التعليمية بما يضمن الوصول إلى مخرجات عالية الجودة، من خلال الاستفادة من الموارد والمصادر المهنية.</li>
+                                <li>تشجيع المؤسسات على وضع أهداف استراتيجية للتطوير والتحسين، وبناء خطط لتحقيق هذه الأهداف، والمحافظة على مستوى الأداء الجيد.</li>
+                                <li>إشراك أعضاء المؤسسة في عملية الاعتماد.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الفصل الثالث -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">3</span>
+                        <span>الفصل الثالث: منهجية إعداد معايير الاعتماد المؤسسي</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <h3>المرجعيات والمراجع الأساسية</h3>
+                            <p>استندت الهيئة إلى مجموعة من المراجع والأساسيات التي تمثلت في الآتي:</p>
+                            <ul>
+                                <li>الحفاظ على الهوية والقيم الوطنية مع مراعاة المنظومة الدولية.</li>
+                                <li>صياغة بنية تكاملية للمعايير بما يتوافق مع المعايير الدولية.</li>
+                                <li>تطبيق مفهوم "العملية" وقياس المدخلات، والعمليات، والمخرجات، مع التأكيد على أهمية:</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>أهمية مفهوم العملية</h3>
+                            <ul>
+                                <li>الطالب هو محور العملية التعليمية، وهذه العملية ناتج المحور.</li>
+                                <li>ربط التعليم الفني بسوق العمل.</li>
+                                <li>التوجهات الحديثة في توظيف المهارات ومتطلبات سوق العمل.</li>
+                                <li>التكامل والتفاعل مع المؤسسات الإنتاجية.</li>
+                                <li>التقويم والتحسين المستمر للجودة.</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>الخطوات المنهجية المتبعة</h3>
+                            <ul>
+                                <li>دراسة مقارنة بمعايير الجودة في التعليم الفني والتقني على المستوى الدولي.</li>
+                                <li>الاستعانة بمجموعة من الخبراء في جودة التعليم.</li>
+                                <li>دراسة المعايير القياسية الدولية ISO 21001:2018 الخاصة بمنظمات إدارة المؤسسات التعليمية.</li>
+                                <li>المعايير القياسية الدولية ذات الصلة بمعايير الاعتماد: ISO 9001:2015، ISO 14001:2015، ISO 45001:2018، ISO 29992:2018.</li>
+                                <li>أفضل ممارسات دول الاتحاد الأوروبي (EQAVET).</li>
+                                <li>دراسات خاصة بمعايير ومؤشرات الجودة في التعليم الفني والتدريب المهني (ETF، CEDEFOP).</li>
+                                <li>معايير ومؤشرات مطبقة في مؤسسات التعليم الفني في عدد من الدول الأوروبية (النمسا، الدنمارك، بريطانيا، اليونان، إسبانيا، أيرلندا، اسكتلندا، هولندا).</li>
+                                <li>معايير ومؤشرات مطبقة في مؤسسات التعليم الفني في بعض الدول الأفريقية وأمريكا وآسيا (الهند، تركيا، الولايات المتحدة، جنوب أفريقيا، نيوزيلندا).</li>
+                                <li>معايير ومؤشرات مطبقة في مؤسسات التعليم الفني في بعض الدول العربية (السعودية، الإمارات، لبنان، الأردن).</li>
+                                <li>النموذج الأوروبي للتميز في الجودة في التعليم.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الفصل الرابع - المعايير الثمانية -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">4</span>
+                        <span>الفصل الرابع: معايير ومؤشرات اعتماد مؤسسات التعليم الفني والتقني</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <p>توصلت الهيئة إلى اعتماد (8) معايير خاصة باعتماد مؤسسات التعليم الفني والتقني، ولكل منها عدد من المؤشرات (بإجمالي 40 مؤشراً)، وفيما يلي عرض تفصيلي لكل معيار ومؤشراته:</p>
+                        </div>
+
+                        <!-- Standards Summary Cards -->
+                        <div class="standards-summary">
+                            <div class="standard-card">
+                                <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm7 16H5V5h2v2h10V5h2v14Z"/></svg></div>
+                                <div class="name">الحوكمة والإدارة</div>
+                                <div class="count">9 مؤشرات</div>
+                            </div>
+                            <div class="standard-card">
+                                <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 11V3H7v4H3v14h8v-4h2v4h8V11h-4ZM7 19H5v-2h2v2Zm0-4H5v-2h2v2Zm0-4H5V9h2v2Zm4 4H9v-2h2v2Zm0-4H9V9h2v2Zm0-4H9V5h2v2Zm4 8h-2v-2h2v2Zm0-4h-2V9h2v2Zm0-4h-2V5h2v2Zm4 12h-2v-2h2v2Zm0-4h-2v-2h2v2Z"/></svg></div>
+                                <div class="name">الموارد المادية والتسهيلات الداعمة للتعلم</div>
+                                <div class="count">6 مؤشرات</div>
+                            </div>
+                            <div class="standard-card">
+                                <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3Zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3Zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5Zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5Z"/></svg></div>
+                                <div class="name">الموارد البشرية</div>
+                                <div class="count">4 مؤشرات</div>
+                            </div>
+                            <div class="standard-card">
+                                <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2H8a2 2 0 0 0-2 2v.5L4 5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.5l2-1.5a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Zm-2 16H4V7l2-.5V16a2 2 0 0 0 2 2h8v0.5l2 1.5ZM18 16H8V4h10v12Z"/></svg></div>
+                                <div class="name">التعليم والتدريب والتعلم</div>
+                                <div class="count">5 مؤشرات</div>
+                            </div>
+                            <div class="standard-card">
+                                <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25ZM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83Z"/></svg></div>
+                                <div class="name">تقييم المتعلم</div>
+                                <div class="count">4 مؤشرات</div>
+                            </div>
+                            <div class="standard-card">
+                                <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.5 12.5 9.6 14.4a1.5 1.5 0 0 1-2.12 0 1.5 1.5 0 0 1 0-2.12l3.06-3.06a3.5 3.5 0 0 1 4.95 0l.71.71L20 6.13V4h2v6h-6V8h2.13l-3.34 3.34-.71-.71a1.5 1.5 0 0 0-2.12 0l-3.06 3.06a3.5 3.5 0 0 0 0 4.95 3.5 3.5 0 0 0 4.95 0l1.9-1.9-1.42-1.41-1.9 1.9a1.5 1.5 0 0 1-2.12 0 1.5 1.5 0 0 1 0-2.12l3.06-3.06ZM4 4v6h2V8.13l3.34 3.34 1.42-1.41L7.41 6.71 9 5.13V4H4Z"/></svg></div>
+                                <div class="name">دعم المتعلم</div>
+                                <div class="count">5 مؤشرات</div>
+                            </div>
+                            <div class="standard-card">
+                                <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8ZM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96ZM4.26 14a7.96 7.96 0 0 1 0-4h3.38a16.6 16.6 0 0 0 0 4H4.26Zm.81 2h2.95c.34 1.25.8 2.45 1.38 3.56A7.99 7.99 0 0 1 5.07 16Zm2.95-8H5.07a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.02 8ZM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96ZM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4Zm.25 5.56c.58-1.11 1.04-2.31 1.38-3.56h2.95a8 8 0 0 1-4.33 3.56ZM16.36 14a16.6 16.6 0 0 0 0-4h3.38a7.96 7.96 0 0 1 0 4h-3.38Z"/></svg></div>
+                                <div class="name">المشاركة المجتمعية وارتباطها بسوق العمل</div>
+                                <div class="count">3 مؤشرات</div>
+                            </div>
+                            <div class="standard-card">
+                                <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.65 6.35A7.96 7.96 0 0 0 12 4a8 8 0 0 0-8 8 8 8 0 0 0 8 8c3.73 0 6.84-2.55 7.73-6h-2.08a6 6 0 1 1-1.49-6.16L13 11h7V4l-2.35 2.35Z"/></svg></div>
+                                <div class="name">ضمان الجودة والتحسين المستمر</div>
+                                <div class="count">4 مؤشرات</div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الأول -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm7 16H5V5h2v2h10V5h2v14Z"/></svg></span>
+                                <span>المعيار الأول: الحوكمة والإدارة (9 مؤشرات)</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <div class="indicator"><span class="indicator-number">1-1</span>توجد لدى المؤسسة رؤية ورسالة واضحة تدرك دورها، وتضعها بمشاركة أصحاب المصلحة والمجتمع المحلي.</div>
+                                    <div class="indicator"><span class="indicator-number">1-2</span>توجد لدى المؤسسة أهداف واضحة ومعلنة، وتعمل على تحقيقها من خلال إجراءات فعالة.</div>
+                                    <div class="indicator"><span class="indicator-number">1-3</span>تتابع جميع الأدوار والمسؤوليات، وتحديد القيادة الفعلية بما يتوافق مع اللوائح.</div>
+                                    <div class="indicator"><span class="indicator-number">1-4</span>تطبق المؤسسة خطة دورية لتنمية قدرات أعضاءها، وتعمل على المراجعة والتقييم وقليل الفجوات.</div>
+                                    <div class="indicator"><span class="indicator-number">1-5</span>تقوم مجالس الإدارة بالمؤسسة بدورها في اتخاذ القرارات المهمة.</div>
+                                    <div class="indicator"><span class="indicator-number">1-6</span>تطبق المؤسسة منظومة فعالة للإثبات والمساءلة، وقيم العمل الإيجابية لأفرادها.</div>
+                                    <div class="indicator"><span class="indicator-number">1-7</span>توفر المؤسسة موارد إضافية تتوافق مع اللوائح المنظمة، وتعمل على الموارد المالية بكفاءة.</div>
+                                    <div class="indicator"><span class="indicator-number">1-8</span>تطبق المؤسسة منظومة فعالاً للمعلومات والبيانات لدعم اتخاذ القرارات الإدارية والتعليمية.</div>
+                                    <div class="indicator"><span class="indicator-number">1-9</span>تطبق المؤسسة منظومة فعالاً للمتابعة الأنشطة الإدارية.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الثاني -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 11V3H7v4H3v14h8v-4h2v4h8V11h-4ZM7 19H5v-2h2v2Zm0-4H5v-2h2v2Zm0-4H5V9h2v2Zm4 4H9v-2h2v2Zm0-4H9V9h2v2Zm0-4H9V5h2v2Zm4 8h-2v-2h2v2Zm0-4h-2V9h2v2Zm0-4h-2V5h2v2Zm4 12h-2v-2h2v2Zm0-4h-2v-2h2v2Z"/></svg></span>
+                                <span>المعيار الثاني: الموارد المادية والتسهيلات الداعمة للتعلم (6 مؤشرات)</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <div class="indicator"><span class="indicator-number">2-1</span>توفر المؤسسة البنية التحتية المناسبة والحالة الصالحة للاستخدام.</div>
+                                    <div class="indicator"><span class="indicator-number">2-2</span>توفر المؤسسة التسهيلات والموارد الداعمة للتعلم والتعليم، وإدارة الأنشطة المختلفة.</div>
+                                    <div class="indicator"><span class="indicator-number">2-3</span>توفر المؤسسة البنية الأساسية التكنولوجية ووسائل الاتصال الكافية للأنشطة التعليمية والإدارية.</div>
+                                    <div class="indicator"><span class="indicator-number">2-4</span>تطبق المؤسسة إجراءات محددة تضمن الحفاظ على الموارد، والتعامل مع حالات الطوارئ والأزمات.</div>
+                                    <div class="indicator"><span class="indicator-number">2-5</span>توفر المؤسسة البيئة التعليمية الصحية للمتدربين والمدربين.</div>
+                                    <div class="indicator"><span class="indicator-number">2-6</span>تطبق المؤسسة إجراءات محددة ودورية للصيانة بالتعاون مع الجهات المعنية.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الثالث -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3Zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3Zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5Zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5Z"/></svg></span>
+                                <span>المعيار الثالث: الموارد البشرية (4 مؤشرات)</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <div class="indicator"><span class="indicator-number">3-1</span>تطبق المؤسسة قواعد وإجراءات محددة في التعيين بمدى الكفاية والاختصاص.</div>
+                                    <div class="indicator"><span class="indicator-number">3-2</span>توفر المؤسسة برامج تنمية مهنية مستمرة لرفع مهارات المدربين بما يعزز جودة بيئة التعليم والتعلم والتدريب.</div>
+                                    <div class="indicator"><span class="indicator-number">3-3</span>تطبق المؤسسة خطة دورية لتنمية قدرات المدربين، وقليل الفجوات.</div>
+                                    <div class="indicator"><span class="indicator-number">3-4</span>تنفذ المؤسسة التقييم الدوري لأداء جميع أفراد الموارد البشرية، وتستخدم نتائجها في التحسين المستمر.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الرابع -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2H8a2 2 0 0 0-2 2v.5L4 5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.5l2-1.5a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Zm-2 16H4V7l2-.5V16a2 2 0 0 0 2 2h8v0.5l2 1.5ZM18 16H8V4h10v12Z"/></svg></span>
+                                <span>المعيار الرابع: التعليم والتدريب والتعلم (5 مؤشرات)</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <div class="indicator"><span class="indicator-number">4-1</span>تنفذ المؤسسة آليات وإجراءات واضحة ومتابعة لإدارة العملية التعليمية: التعليم والتعلم بما يضمن جودة.</div>
+                                    <div class="indicator"><span class="indicator-number">4-2</span>تنفذ المؤسسة آليات وإجراءات واضحة ومتابعة لإدارة العملية التعليمية: التدريب والتعلم في التخصصات الفنية بما يضمن جودة.</div>
+                                    <div class="indicator"><span class="indicator-number">4-3</span>تطبق المؤسسة إجراءات محددة تضمن توفر مصادر التعلم الكافية والمناسبة، وتعمل على إدارتها بكفاءة.</div>
+                                    <div class="indicator"><span class="indicator-number">4-4</span>تنفذ المؤسسة آليات للمتابعة وضمان جودة أماكن التدريب.</div>
+                                    <div class="indicator"><span class="indicator-number">4-5</span>تطبق المؤسسة آليات للمتابعة لضبط العملية التعليمية.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الخامس -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25ZM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83Z"/></svg></span>
+                                <span>المعيار الخامس: تقييم المتعلم (4 مؤشرات)</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <div class="indicator"><span class="indicator-number">5-1</span>تنفذ المؤسسة إجراءات محددة لإدارة الامتحانات في المواد الثقافية.</div>
+                                    <div class="indicator"><span class="indicator-number">5-2</span>تنفذ المؤسسة إجراءات محددة لإدارة الامتحانات والتقييمات في التدريب الفني والمهني.</div>
+                                    <div class="indicator"><span class="indicator-number">5-3</span>تطبق المؤسسة قواعد محددة للتعامل مع نتائج التقييم والامتحانات.</div>
+                                    <div class="indicator"><span class="indicator-number">5-4</span>تستخدم المؤسسة نتائج تقييم المتعلم لقياس فاعلية العملية التعليمية، وتحديد وجوه الدعم المطلوب للتحسين.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار السادس -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.5 12.5 9.6 14.4a1.5 1.5 0 0 1-2.12 0 1.5 1.5 0 0 1 0-2.12l3.06-3.06a3.5 3.5 0 0 1 4.95 0l.71.71L20 6.13V4h2v6h-6V8h2.13l-3.34 3.34-.71-.71a1.5 1.5 0 0 0-2.12 0l-3.06 3.06a3.5 3.5 0 0 0 0 4.95 3.5 3.5 0 0 0 4.95 0l1.9-1.9-1.42-1.41-1.9 1.9a1.5 1.5 0 0 1-2.12 0 1.5 1.5 0 0 1 0-2.12l3.06-3.06ZM4 4v6h2V8.13l3.34 3.34 1.42-1.41L7.41 6.71 9 5.13V4H4Z"/></svg></span>
+                                <span>المعيار السادس: دعم المتعلم (5 مؤشرات)</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <div class="indicator"><span class="indicator-number">6-1</span>تقدم المؤسسة الدعم التعليمي للطلاب المتفوقين والموهوبين، وذوي الاحتياجات الخاصة.</div>
+                                    <div class="indicator"><span class="indicator-number">6-2</span>توفر المؤسسة الإرشاد المهني والتوجيه التعليمي لمساعدة المتدرب في اختيار المسارات المهنية.</div>
+                                    <div class="indicator"><span class="indicator-number">6-3</span>تطبق المؤسسة أساليب محددة للكشف عن الموهوبين والمتدربين، وتقديم الدعم اللازم لهم.</div>
+                                    <div class="indicator"><span class="indicator-number">6-4</span>تنفذ المؤسسة خطة للأنشطة الاجتماعية والرياضية تراعي احتياجات المتعلم.</div>
+                                    <div class="indicator"><span class="indicator-number">6-5</span>تقدم المؤسسة خدمات الدعم النفسي والاجتماعي، وتعمل على تعزيز السلوكيات الجيدة للمتدرب.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار السابع -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8ZM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96ZM4.26 14a7.96 7.96 0 0 1 0-4h3.38a16.6 16.6 0 0 0 0 4H4.26Zm.81 2h2.95c.34 1.25.8 2.45 1.38 3.56A7.99 7.99 0 0 1 5.07 16Zm2.95-8H5.07a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.02 8ZM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96ZM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4Zm.25 5.56c.58-1.11 1.04-2.31 1.38-3.56h2.95a8 8 0 0 1-4.33 3.56ZM16.36 14a16.6 16.6 0 0 0 0-4h3.38a7.96 7.96 0 0 1 0 4h-3.38Z"/></svg></span>
+                                <span>المعيار السابع: المشاركة المجتمعية وارتباطها بسوق العمل (3 مؤشرات)</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <div class="indicator"><span class="indicator-number">7-1</span>تنفذ المؤسسة برامج وخطط خدمة المجتمع والحفاظ على البيئة، بما يضمن تحقيقها.</div>
+                                    <div class="indicator"><span class="indicator-number">7-2</span>تعمل المؤسسة على بناء شراكات مع سوق العمل تساعد في تنمية المتدربين مهنياً وتعليمياً.</div>
+                                    <div class="indicator"><span class="indicator-number">7-3</span>تنفذ المؤسسة أنشطة وخدمات للتشغيل والتدريب والتوظيف مع جهات سوق العمل.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الثامن -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.65 6.35A7.96 7.96 0 0 0 12 4a8 8 0 0 0-8 8 8 8 0 0 0 8 8c3.73 0 6.84-2.55 7.73-6h-2.08a6 6 0 1 1-1.49-6.16L13 11h7V4l-2.35 2.35Z"/></svg></span>
+                                <span>المعيار الثامن: ضمان الجودة والتحسين المستمر (4 مؤشرات)</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <div class="indicator"><span class="indicator-number">8-1</span>توفر المؤسسة وحدة لضمان الجودة بمهام محددة وموارد بشرية مدربة ومجهزة.</div>
+                                    <div class="indicator"><span class="indicator-number">8-2</span>تنفذ المؤسسة خطة عمل سنوية لإجراء التقويم الذاتي في ضوء معايير الاعتماد.</div>
+                                    <div class="indicator"><span class="indicator-number">8-3</span>تنفذ المؤسسة خطط بناء على نتائج التقويم الذاتي، وتعمل على تحسينها ومتابعتها.</div>
+                                    <div class="indicator"><span class="indicator-number">8-4</span>تعد المؤسسة تقارير دورية عن أنشطة التحسين والتطوير، وتعمل على نشرها بفاعلية.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ملحق 1 - المؤسسات -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">5</span>
+                        <span>ملحق (1): مؤشرات المستوى المستهدف لأداء الفصول - المؤسسات</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <p>يتضمن هذا الملخص مؤشرات الأداء المستهدف لكل معيار من المعايير الثمانية، مع توضيح المستوى المطلوب تحقيقه في كل مؤشر من المؤشرات الأربعين، وذلك لقياس مدى استيفاء المؤسسة لمعايير الاعتماد.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ملحق 2 - المصطلحات -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">6</span>
+                        <span>ملحق (2): المصطلحات والمفاهيم</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <p>يضم هذا الملحق مجموعة من المصطلحات والمفاهيم الأساسية المستخدمة في الوثيقة، وذلك لتوحيد الفهم وتوضيح المعاني الدقيقة للمفاهيم الواردة في معايير ومؤشرات الاعتماد المؤسسي.</p>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">1</span>الفصل</div>
+                            <div class="term-definition">وحدة أساسية في المعايير، وتتكون من مجموعة من المؤشرات التي تقيس مدى تحقق المعيار.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">2</span>أصحاب المصلحة</div>
+                            <div class="term-definition">الأفراد أو الجهات الذين يتأثرون بقرارات وأنشطة المؤسسة أو يؤثر فيها، ويشمل ذلك المتعلمين، وأولياء الأمور، والمدربين، والإداريين، وسوق العمل، والمجتمع المحلي.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">3</span>الاعتماد البرامجي</div>
+                            <div class="term-definition">قرار من الهيئة باستيفاء برنامج تعليمي أو تدريبي محدد لمعايير الجودة، ويمنح للبرامج التي تحقق مستوى جودة معين.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">4</span>الاعتماد المؤسسي</div>
+                            <div class="term-definition">قرار من الهيئة باستيفاء المؤسسة التعليمية لمعايير الجودة، ويمنح للمؤسسات التي تحقق مستوى جودة معين.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">5</span>الأنشطة الرياضية</div>
+                            <div class="term-definition">الأنشطة البدنية والمهارات الحركية التي تمارس بشكل منظم، وتسهم في تنمية القدرات البدنية والمهارات الحركية لدى المتعلمين.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">6</span>البرامج التعليمية</div>
+                            <div class="term-definition">مجموعة المقررات الدراسية والأنشطة التعليمية التي يتم تنفيذها وفق خطة زمنية محددة، بهدف تحقيق أهداف تعليمية معينة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">7</span>التحقق</div>
+                            <div class="term-definition">التأكد من تنفيذ الإجراءات والعمليات وفق المعايير والمواصفات المحددة، ويتم من خلال المراجعة والتدقيق.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">8</span>التعلم المتمركز حول المتعلم</div>
+                            <div class="term-definition">نهج تعليمي يجعل المتعلم محور العملية التعليمية، ويعمل على تنمية قدراته ومهاراته، ويوفر له بيئة تعليمية محفزة وداعمة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">9</span>التقويم</div>
+                            <div class="term-definition">عملية إصدار أحكام على الأداء أو المخرجات بناءً على معايير محددة، بهدف التحسين والتطوير.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">10</span>التقويم التجميعي</div>
+                            <div class="term-definition">تقييم شامل للمتعلم في نهاية فترة زمنية معينة، بهدف قياس مدى تحقيقه للأهداف التعليمية، وإصدار حكم على أدائه.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">11</span>التقويم التكويني</div>
+                            <div class="term-definition">متابعة مستمرة لأداء المتعلم خلال العملية التعليمية، بهدف تحديد نقاط القوة والضعف، وتقديم التغذية الراجعة للتحسين.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">12</span>التقويم الذاتي</div>
+                            <div class="term-definition">تقييم تقوم به المؤسسة لنفسها، بهدف تحديد نقاط القوة والضعف، ووضع خطط للتحسين والتطوير.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">13</span>التوصيل لسوق العمل</div>
+                            <div class="term-definition">عملية انتقال المتعلم من مرحلة التعليم إلى مرحلة العمل، وتشمل إعداد المتعلم لسوق العمل، وتوجيهه، ومتابعة توظيفه.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">14</span>التوظيف</div>
+                            <div class="term-definition">شغل الوظائف المناسبة للمؤهلات والمهارات التي يمتلكها المتعلم، ويتم من خلال عمليات التوظيف والتعيين.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">15</span>الجودة</div>
+                            <div class="term-definition">مجموعة الخواص والخصائص التي تحقق المتطلبات والمعايير المحددة، وتعمل على تحقيق رضا المتعلم وأصحاب المصلحة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">16</span>خطة التحسين</div>
+                            <div class="term-definition">خطة تضعها المؤسسة لرفع الأداء وتحسين الجودة، وتشمل أهدافاً محددة، وأنشطة، ومؤشرات قياس، وجداول زمنية.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">17</span>الدمج المؤسسي</div>
+                            <div class="term-definition">دمج ذوي الاحتياجات الخاصة في المؤسسات التعليمية، وتوفير البيئة الداعمة لهم، وتمكينهم من المشاركة الفعالة في العملية التعليمية.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">18</span>الرسالة</div>
+                            <div class="term-definition">الغايات والأهداف والقيم التي تعمل المؤسسة على تحقيقها، وتحدد دور المؤسسة ووظيفتها الأساسية.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">19</span>الرؤية</div>
+                            <div class="term-definition">تطلعات المؤسسة المستقبلية، وما تسعى لتحقيقه على المدى البعيد، وتعمل على توجيه جهود المؤسسة نحو تحقيق أهدافها.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">20</span>شهادة الاعتماد</div>
+                            <div class="term-definition">وثيقة رسمية تصدرها الهيئة، تفيد باستيفاء المؤسسة أو البرنامج لمعايير الجودة، وتمنح لفترة زمنية محددة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">21</span>المراجع / الدليل</div>
+                            <div class="term-definition">مصادر التحقق والأدلة التي تستخدم في عملية التقييم، وتشمل الوثائق، والسجلات، والتقارير، والشواهد المادية.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">22</span>منهجية الأدلة والشواهد</div>
+                            <div class="term-definition">طريقة جمع الأدلة والشواهد التي تستخدم في عملية التقييم، وتشمل الملاحظة، والمقابلة، ومراجعة الوثائق، والاستبيانات.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">23</span>ضمان الجودة</div>
+                            <div class="term-definition">منظومة من الإجراءات والعمليات التي تعمل على تحقيق الجودة، وتشمل التخطيط، والتنفيذ، والتقويم، والتحسين المستمر.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">24</span>الفضاءات التعليمية</div>
+                            <div class="term-definition">الأماكن المخصصة للتعلم والتدريب، وتشمل الفصول الدراسية، والمعامل، والورش، والمكتبات، والملاعب.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">25</span>المقيم الخارجي</div>
+                            <div class="term-definition">المقيم المستقل الذي يقوم بزيارة المؤسسة لتقييم مدى استيفائها لمعايير الجودة، ويصدر تقريراً عن زيارته.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">26</span>مستوى الأداء المستهدف</div>
+                            <div class="term-definition">المستوى المقبول للأداء، والذي يجب أن تحققه المؤسسة في كل مؤشر من مؤشرات الاعتماد.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">27</span>المؤشرات</div>
+                            <div class="term-definition">عبارات محددة قابلة للقياس، توضح مدى تحقق المعيار، وتستخدم في عملية التقييم.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">28</span>مخرجات التعلم</div>
+                            <div class="term-definition">ما يتعلمه المتدرب من معارف ومهارات وقيم، ويتم قياسها في نهاية العملية التعليمية.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">29</span>المراجعة</div>
+                            <div class="term-definition">الوصول إلى الحقائق والتحقق من صحة المعلومات، ويتم من خلال مراجعة الوثائق والسجلات.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">30</span>المسؤولية</div>
+                            <div class="term-definition">الالتزام بالمهام والواجبات الموكلة إلى الفرد أو الجهة، والعمل على إنجازها بكفاءة وفعالية.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">31</span>المشاركة المجتمعية</div>
+                            <div class="term-definition">التعاون مع المجتمع المحلي ومؤسساته، والمشاركة في خدمة المجتمع وتنمية البيئة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">32</span>معايير الاعتماد</div>
+                            <div class="term-definition">قواعد الاستيفاء التي تحدد مستوى الجودة المطلوب في المؤسسة أو البرنامج التعليمي.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">33</span>المقارنة المرجعية</div>
+                            <div class="term-definition">مقارنة أداء المؤسسة مع أفضل الممارسات العالمية، بهدف تحديد الفجوات، ووضع خطط للتحسين.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">34</span>المؤسسات المجتمعية</div>
+                            <div class="term-definition">مؤسسات المجتمع المدني التي تعمل على خدمة المجتمع، والمشاركة في التنمية.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">35</span>نظام إدارة الجودة</div>
+                            <div class="term-definition">منظومة إدارة الجودة التي تعمل على تحقيق الجودة في جميع عمليات المؤسسة، وتشمل التخطيط، والتنفيذ، والتقويم، والتحسين المستمر.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">36</span>وحدة التدريب</div>
+                            <div class="term-definition">وحدة التدريب المدمج التي تعمل على توفير التدريب العملي للمتعلمين في بيئة العمل الحقيقية.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">37</span>وحدة المهارات</div>
+                            <div class="term-definition">وحدة تنمية المهارات التي تعمل على تنمية مهارات المتعلمين، وتوفير البيئة الداعمة لهم.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">38</span>الحوكمة</div>
+                            <div class="term-definition">نظام من القواعد والإجراءات التي تعمل على تنظيم عمل المؤسسة، وتحقيق الشفافية والمساءلة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">39</span>التحسين المستمر</div>
+                            <div class="term-definition">تطوير الأداء بشكل مستمر، من خلال مراجعة العمليات، وتحديد الفجوات، ووضع خطط للتحسين.</div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ==================== قسم البرامج ==================== -->
+        <div id="programs" class="section">
+
+            <!-- المقدمة -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">0</span>
+                        <span>المقدمة - معايير البرامج</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <p>إن بناء منظومة متكاملة لضمان الجودة والاعتماد لمؤسسات وبرامج التعليم الفني والتقني والتدريب المهني يمثل حجر الأساس وأوزان العدالة في ضمان جودة التعليم الفني والتقني، في ظل ما نشهده في الآونة الأخيرة من اهتمام الدولة بمنظومة التعليم الفني والتقني والتدريب المهني، منذ انطلاقها في بناء التنمية المستدامة، والتي شملت تحديث الموارد التعليمية والبنية في المؤسسات، والتوسع في التنوع، وتلبية احتياجات سوق العمل المتغيرة، وتعزيز مشاركة القطاع الخاص، وتحقيق رؤية مصر 2030.</p>
+                            <p>وقد أصدر القرار الجمهوري رقم (160) لسنة 2022م بإنشاء الهيئة المصرية لضمان جودة التعليم والاعتماد في التعليم الفني والتقني والتدريب المهني (ناقتإ)، وقد قامت الهيئة في ضوء التكليفات المنوطة بها بوضع معايير اعتماد برامج التعليم الفني والتقني، وذلك بالاستعانة بالخبراء المتميزين وأصحاب المصلحة والمعنيين، وبما يتوافق مع التوجهات العالمية في مجال الجودة في التعليم، والتجارب الدولية، ومعايير الجودة في التعليم الفني والتقني.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الفصل الأول -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">1</span>
+                        <span>الفصل الأول: الهيئة المصرية لضمان جودة التعليم والاعتماد (ناقتإ)</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <h3>1-1: تعريف بالهيئة</h3>
+                            <p>أُنشئت الهيئة المصرية لضمان جودة التعليم والاعتماد في التعليم الفني والتقني والتدريب المهني (ناقتإ) بعد صدور القرار الجمهوري (11) أكتوبر 2022م بإصدار القانون رقم (160) لسنة 2022م، بهدف وجود كيان مستقل، ذي شخصية اعتبارية عامة، يتبع رئيس مجلس الوزراء، ويسهم في رفع جودة منظومة التعليم بما يتوافق مع معايير الاعتماد للمؤسسات والبرامج من التعليم الفني والتقني والتدريب المهني، بما يخدم سياسات وخطط التنمية المستدامة للدولة، ومتطلبات أسواق العمل، وذلك فيما يخص المؤسسات الآتية:</p>
+                            <ul>
+                                <li>مؤسسات التعليم الفني بمختلف أنواعها وتخصصاتها ومراحلها.</li>
+                                <li>مؤسسات التعليم التقني (فوق المتوسط) من معاهد وكليات (تقنية).</li>
+                                <li>مراكز التدريب المهني النظامية وغير النظامية.</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>2-1: رؤية الهيئة</h3>
+                            <p>تسعى الهيئة إلى أن تكون هيئة رائدة على المستوى المحلي والدولي كهيئة اعتماد متميزة لمؤسسات وبرامج التعليم الفني والتقني والتدريب المهني في ضمان الجودة، في إطار شراكات مؤثرة في تطوير التعليم في مصر.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>3-1: رسالة الهيئة</h3>
+                            <p>ضمان بناء وتطوير منظومة متكاملة للجودة لمؤسسات وبرامج التعليم الفني والتقني والتدريب المهني وفق معايير وطنية محددة وواضحة تتوافق مع المواصفات القياسية الدولية، ومراعاةً للسياق المحلي والدولي، بما يخدم سياسات وخطط التنمية الوطنية في الجمهورية العربية الجديدة المستدامة، وفي إطار رؤية مصر 2030.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>4-1: أهداف الهيئة</h3>
+                            <ul>
+                                <li>نشر ثقافة الجودة.</li>
+                                <li>وضع معايير ومؤشرات لاعتماد المؤسسات والبرامج التعليمية في التعليم (التقني، والفني، والتقني والتدريب المهني).</li>
+                                <li>دعم القدرات التعليمية والتربوية على التقييم الذاتي.</li>
+                                <li>رفع جودة منظومة التعليم الفني (التقني، والتدريب المهني) من مؤسسات وبرامج.</li>
+                                <li>تطبيق معايير ومؤشرات الاعتماد على مؤسسات التعليم (التقني، والفني، والتقني والتدريب المهني) للتقييم الشامل.</li>
+                                <li>توثيق الثقة في جودة مخرجات العملية التعليمية والتربوية على المستوى المحلي والدولي.</li>
+                                <li>وضع معايير وآليات التقويم اللازمة لطرق قياس جودة البرامج التعليمية في التعليم (التقني، والتدريب المهني).</li>
+                                <li>وضع منظومة لقياس جودة البرامج التعليمية في التعليم (التقني، والتدريب المهني) ومتابعتها بشكل دوري لضمان توافقها مع المعايير الدولية.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الفصل الثاني -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">2</span>
+                        <span>الفصل الثاني: الاعتماد البرامجي</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <h3>1-2: مفهوم الاعتماد البرامجي</h3>
+                            <p>الاعتماد البرامجي هو قرار من الهيئة يفيد باستيفاء البرنامج التعليمي أو التدريبي لمعايير الجودة التي يحددها هذا الدليل، ويتطلب ذلك أن يقوم البرنامج بتطبيق مبادئ وفلسفة الجودة في جميع العمليات التي يقوم بها؛ من خلال تطبيق معايير شاملة للعمل، وتطبيق نظام مسؤولية المتعلم، وتطبيق نظام جمع البيانات والمعلومات وتوثيقها بشكل منظم، والعمل بالمشاركة، وتيسير السبل، والتوظيف الأمثل للموارد، والحفاظ على البنية التحتية، وتحسين الموارد المادية والبشرية، بما يضمن توظيف الخريج في المجتمع محلياً ودولياً.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>2-2: أهداف الاعتماد البرامجي</h3>
+                            <ul>
+                                <li>تشجيع البرامج التعليمية على إجراء تحسينات على مستوى جميع مكونات العملية التعليمية، وعلى مستوى المخرجات، بما يدفعها للعمل على تحسين أدائها في إطار تحسين مستمر ومنظم يخلق روح التنافس بين البرامج التعليمية.</li>
+                                <li>تشجيع البرامج على رفع مستوى الممارسات التعليمية بما يضمن الوصول إلى مخرجات عالية الجودة، من خلال الاستفادة من الموارد والمصادر المهنية.</li>
+                                <li>تشجيع البرامج على وضع أهداف استراتيجية للتطوير والتحسين، وبناء خطط لتحقيق هذه الأهداف، والمحافظة على مستوى الأداء الجيد.</li>
+                                <li>إشراك أعضاء البرنامج في عملية الاعتماد.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الفصل الثالث -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">3</span>
+                        <span>الفصل الثالث: منهجية إعداد معايير الاعتماد البرامجي</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <h3>المرجعيات والمراجع الأساسية</h3>
+                            <p>استندت الهيئة إلى مجموعة من المراجع والأساسيات التي تمثلت في الآتي:</p>
+                            <ul>
+                                <li>الحفاظ على الهوية والقيم الوطنية مع مراعاة المنظومة الدولية.</li>
+                                <li>صياغة بنية تكاملية للمعايير بما يتوافق مع المعايير الدولية.</li>
+                                <li>تطبيق مفهوم "العملية" وقياس المدخلات، والعمليات، والمخرجات، مع التأكيد على أهمية:</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>أهمية مفهوم العملية</h3>
+                            <ul>
+                                <li>الطالب هو محور العملية التعليمية، وهذه العملية ناتج المحور.</li>
+                                <li>ربط التعليم الفني بسوق العمل.</li>
+                                <li>التوجهات الحديثة في توظيف المهارات ومتطلبات سوق العمل.</li>
+                                <li>التكامل والتفاعل مع المؤسسات الإنتاجية.</li>
+                                <li>التقويم والتحسين المستمر للجودة.</li>
+                            </ul>
+                        </div>
+
+                        <div class="content-section">
+                            <h3>الخطوات المنهجية المتبعة</h3>
+                            <ul>
+                                <li>دراسة مقارنة بمعايير الجودة في التعليم الفني والتقني على المستوى الدولي.</li>
+                                <li>الاستعانة بمجموعة من الخبراء في جودة التعليم.</li>
+                                <li>دراسة المعايير القياسية الدولية ISO 21001:2018 الخاصة بمنظمات إدارة المؤسسات التعليمية.</li>
+                                <li>المعايير القياسية الدولية ذات الصلة بمعايير الاعتماد: ISO 9001:2015، ISO 14001:2015، ISO 45001:2018، ISO 29992:2018.</li>
+                                <li>أفضل ممارسات دول الاتحاد الأوروبي (EQAVET).</li>
+                                <li>دراسات خاصة بمعايير ومؤشرات الجودة في التعليم الفني والتدريب المهني (ETF، CEDEFOP).</li>
+                                <li>معايير ومؤشرات مطبقة في مؤسسات التعليم الفني في عدد من الدول الأوروبية (النمسا، الدنمارك، بريطانيا، اليونان، إسبانيا، أيرلندا، اسكتلندا، هولندا).</li>
+                                <li>معايير ومؤشرات مطبقة في مؤسسات التعليم الفني في بعض الدول الأفريقية وأمريكا وآسيا (الهند، تركيا، الولايات المتحدة، جنوب أفريقيا، نيوزيلندا).</li>
+                                <li>معايير ومؤشرات مطبقة في مؤسسات التعليم الفني في بعض الدول العربية (السعودية، الإمارات، لبنان، الأردن).</li>
+                                <li>النموذج الأوروبي للتميز في الجودة في التعليم.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الفصل الرابع - المعايير الأربعة -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">4</span>
+                        <span>الفصل الرابع: معايير ومؤشرات اعتماد برامج التعليم الفني والتقني</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <p>توصلت الهيئة إلى اعتماد (4) معايير خاصة باعتماد برامج التعليم الفني والتقني، ولكل منها عدد من المؤشرات (بإجمالي 25 مؤشراً)، وفيما يلي عرض تفصيلي لكل معيار ومؤشراته:</p>
+                        </div>
+
+                        <!-- Standards Summary Cards -->
+                        <div class="standards-summary">
+                            <div class="standard-card">
+                                <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm7 16H5V5h2v2h10V5h2v14Z"/></svg></div>
+                                <div class="name">إدارة البرنامج</div>
+                                <div class="count">7 مؤشرات</div>
+                            </div>
+                            <div class="standard-card">
+                                <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 11V3H7v4H3v14h8v-4h2v4h8V11h-4ZM7 19H5v-2h2v2Zm0-4H5v-2h2v2Zm0-4H5V9h2v2Zm4 4H9v-2h2v2Zm0-4H9V9h2v2Zm0-4H9V5h2v2Zm4 8h-2v-2h2v2Zm0-4h-2V9h2v2Zm0-4h-2V5h2v2Zm4 12h-2v-2h2v2Zm0-4h-2v-2h2v2Z"/></svg></div>
+                                <div class="name">الموارد والسلامة المهنية</div>
+                                <div class="count">6 مؤشرات</div>
+                            </div>
+                            <div class="standard-card">
+                                <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2H8a2 2 0 0 0-2 2v.5L4 5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.5l2-1.5a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Zm-2 16H4V7l2-.5V16a2 2 0 0 0 2 2h8v0.5l2 1.5ZM18 16H8V4h10v12Z"/></svg></div>
+                                <div class="name">التعليم والتدريب والتعلم والتقويم</div>
+                                <div class="count">9 مؤشرات</div>
+                            </div>
+                            <div class="standard-card">
+                                <div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.65 6.35A7.96 7.96 0 0 0 12 4a8 8 0 0 0-8 8 8 8 0 0 0 8 8c3.73 0 6.84-2.55 7.73-6h-2.08a6 6 0 1 1-1.49-6.16L13 11h7V4l-2.35 2.35Z"/></svg></div>
+                                <div class="name">ضمان جودة البرنامج والتحسين المستمر</div>
+                                <div class="count">3 مؤشرات</div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الأول -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm7 16H5V5h2v2h10V5h2v14Z"/></svg></span>
+                                <span>المعيار الأول: إدارة البرنامج (7 مؤشرات)</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <p style="margin-bottom: 15px; color: #4a5568;">تطبق إدارة البرنامج إجراءات إدارية فعالة، وتوفر بيئة تنظيمية داعمة للتعلم والتعليم.</p>
+                                    <div class="indicator"><span class="indicator-number">1-1</span>تطبق إدارة البرنامج إجراءات إدارية فعالة، وتوفر بيئة تنظيمية داعمة متكاملة.</div>
+                                    <div class="indicator"><span class="indicator-number">1-2</span>تنفذ إدارة البرنامج آليات وإجراءات واضحة ومتابعة لإدارة العملية التعليمية: التعليم والتعلم بما يضمن جودة في المواد الثقافية.</div>
+                                    <div class="indicator"><span class="indicator-number">1-3</span>تنفذ إدارة البرنامج آليات وإجراءات واضحة ومتابعة لإدارة العملية التعليمية: التدريب والتعلم في التخصصات الفنية بما يضمن جودة.</div>
+                                    <div class="indicator"><span class="indicator-number">1-4</span>تتابع إدارة البرنامج توفير التجهيزات والأدوات والمواد المطلوبة، لتنفيذ خطة التعليم والتدريب.</div>
+                                    <div class="indicator"><span class="indicator-number">1-5</span>تتابع إدارة البرنامج خطة الصيانة الدورية للأدوات والمعدات.</div>
+                                    <div class="indicator"><span class="indicator-number">1-6</span>تتابع إدارة البرنامج الصيانة الدورية للغرف التعليمية والإدارية.</div>
+                                    <div class="indicator"><span class="indicator-number">1-7</span>تنفذ إدارة البرنامج آليات لتعزيز مهارات المعلمين والمدربين في بيئة التعليم والتعلم والتقويم.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الثاني -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 11V3H7v4H3v14h8v-4h2v4h8V11h-4ZM7 19H5v-2h2v2Zm0-4H5v-2h2v2Zm0-4H5V9h2v2Zm4 4H9v-2h2v2Zm0-4H9V9h2v2Zm0-4H9V5h2v2Zm4 8h-2v-2h2v2Zm0-4h-2V9h2v2Zm0-4h-2V5h2v2Zm4 12h-2v-2h2v2Zm0-4h-2v-2h2v2Z"/></svg></span>
+                                <span>المعيار الثاني: الموارد والسلامة المهنية (6 مؤشرات)</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <p style="margin-bottom: 15px; color: #4a5568;">يوفر البرنامج موارد بشرية كافية ومؤهلة لتعليم وتدريب الطلاب، وتسهيلات وموارد تعليمية داعمة مناسبة لمتطلبات البرنامج وتحقيق أهدافه.</p>
+                                    <div class="indicator"><span class="indicator-number">2-1</span>يوفر البرنامج الكوادر البشرية المؤهلة والكافية لتعليم وتدريب الطلاب.</div>
+                                    <div class="indicator"><span class="indicator-number">2-2</span>تستوفي الفصول الدراسية والغرف الإدارية للبرنامج الإنشائية والتربوية وفقاً لطبيعة البرنامج.</div>
+                                    <div class="indicator"><span class="indicator-number">2-3</span>تستوفي أماكن التدريب وأماكن التخزين الإنشائية والتربوية وفقاً لمتطلبات البرنامج.</div>
+                                    <div class="indicator"><span class="indicator-number">2-4</span>تستوفي الفصول الدراسية والغرف الإدارية وأماكن التدريب والتخزين متطلبات السلامة والصحة المهنية وفقاً لطبيعة البرنامج.</div>
+                                    <div class="indicator"><span class="indicator-number">2-5</span>توفر الأدوات والمعدات والمواد الصالحة والكافية لتدريب الطلاب وفقاً لمتطلبات التدريب العملية للبرنامج.</div>
+                                    <div class="indicator"><span class="indicator-number">2-6</span>توفر الخامات الصالحة والكافية لتدريب الطلاب وفقاً لمتطلبات التدريب العملية للبرنامج.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الثالث -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2H8a2 2 0 0 0-2 2v.5L4 5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.5l2-1.5a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Zm-2 16H4V7l2-.5V16a2 2 0 0 0 2 2h8v0.5l2 1.5ZM18 16H8V4h10v12Z"/></svg></span>
+                                <span>المعيار الثالث: التعليم والتدريب والتعلم والتقويم (9 مؤشرات)</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <p style="margin-bottom: 15px; color: #4a5568;">يطبق البرنامج نهج تعليمي يركز على الطالب، ويطبق استراتيجيات تعليم، وتدريب وتقويم متنوعة وفعالة تدعم اكتساب الطالب لمخرجات التخصص، ويقدم البرنامج الدعم التعليمي والإرشاد المهني والسلوكي، لتحقيق النمو المعرفي والمهني والسلوكي لدى الطالب.</p>
+                                    <div class="indicator"><span class="indicator-number">3-1</span>يستخدم معلمو المقررات الثقافية/الأساسية استراتيجيات تعليم وتعلم متنوعة تحقق مخرجات التعلم المستهدفة.</div>
+                                    <div class="indicator"><span class="indicator-number">3-2</span>يستخدم المعلمون/المقيمون استراتيجيات تعليم وتعلم متنوعة بما يكتسب الطالب المعارف المطلوبة.</div>
+                                    <div class="indicator"><span class="indicator-number">3-3</span>يستخدم المقيمون/المدربون استراتيجيات وبيئات تدريب متنوعة بما يكتسب الطالب المهارات المطلوبة.</div>
+                                    <div class="indicator"><span class="indicator-number">3-4</span>يستخدم معلمو المقررات الثقافية/الأساسية أساليب تقويم متنوعة وملائمة لقياس مخرجات التعلم المستهدفة.</div>
+                                    <div class="indicator"><span class="indicator-number">3-5</span>يطبق المقيم/المدرب أدوات التقويم وفقاً لمتطلبات البرنامج.</div>
+                                    <div class="indicator"><span class="indicator-number">3-6</span>يطبق نظام واضح وعادل لإدارة الامتحانات والتقييمات وفقاً للمناهج/البرامج المطبقة (النهج التقليدي).</div>
+                                    <div class="indicator"><span class="indicator-number">3-7</span>يتم تحليل نتائج الطلاب وتقييم إنجازاتهم، لدعم وتحسين عملية التعلم وتدريب الطلاب.</div>
+                                    <div class="indicator"><span class="indicator-number">3-8</span>يقدم البرنامج الدعم والإرشاد الأكاديمي للطلاب لتحسين أدائهم.</div>
+                                    <div class="indicator"><span class="indicator-number">3-9</span>تطبق آليات وأنشطة مختلفة لتسهيل الانتقال إلى سوق العمل (معلومات سوق العمل، التوجيه، ريادة الأعمال، التوظيف)، ويتم التقييم الدوري لفعالية أنشطة والشراكات مع ربط سوق العمل.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الرابع -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.65 6.35A7.96 7.96 0 0 0 12 4a8 8 0 0 0-8 8 8 8 0 0 0 8 8c3.73 0 6.84-2.55 7.73-6h-2.08a6 6 0 1 1-1.49-6.16L13 11h7V4l-2.35 2.35Z"/></svg></span>
+                                <span>المعيار الرابع: ضمان جودة البرنامج والتحسين المستمر (3 مؤشرات)</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <p style="margin-bottom: 15px; color: #4a5568;">يوجد لدى البرنامج نظام لضمان الجودة من خلال وضع خطط وإجراءات التقويم الذاتي الدوري، واستخدام نتائج التقويم في التحسين المستمر للأداء.</p>
+                                    <div class="indicator"><span class="indicator-number">4-1</span>يطبق البرنامج نظم وإجراءات لضمان الجودة تتسق مع نظام ضمان الجودة بالمؤسسة، ويستخدم البرنامج أدوات مناسبة لجمع التغذية الراجعة من أصحاب المصلحة، واستطلاع آراء المستفيدين، وقياس الأداء، والتعامل مع الشكاوى والتظلمات، والاستفادة من تحليل النتائج في تحسين جودة البرنامج.</div>
+                                    <div class="indicator"><span class="indicator-number">4-2</span>تنفذ إدارة البرنامج تقويم ذاتي سنوي للبرنامج في ضوء معايير اعتماد البرامج، وتتم مناقشة تقارير التقويم مع فريق ضمان الجودة بالمؤسسة وتحديد أولويات التحسين.</div>
+                                    <div class="indicator"><span class="indicator-number">4-3</span>تنفذ إدارة البرنامج خطط التحسين المستمر في ضوء نتائج التقويم الذاتي، وتوثق ما تم تنفيذه من أنشطة التحسين.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ملحق 1 - البرامج -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">5</span>
+                        <span>ملحق (1): الوصف الإرشادي لمستوى الأداء المستهدف لمؤشرات اعتماد برامج التعليم الفني والتقني</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <p>يتضمن هذا الملحق الوصف الإرشادي لمستوى الأداء المستهدف لكل مؤشر من مؤشرات المعايير الأربعة لاعتماد برامج التعليم الفني والتقني.</p>
+                        </div>
+
+                        <!-- المعيار الأول - ملحق برامج -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm7 16H5V5h2v2h10V5h2v14Z"/></svg></span>
+                                <span>المعيار الأول: إدارة البرنامج</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <div class="table-scroll"><table class="performance-table">
+                                        <thead>
+                                            <tr>
+                                                <th style="width: 10%;">م</th>
+                                                <th style="width: 45%;">المؤشر</th>
+                                                <th style="width: 45%;">الوصف الإرشادي لمستوى الأداء المستهدف</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td><strong>1-1</strong></td>
+                                                <td>تطبق إدارة البرنامج إجراءات إدارية فعالة، وتوفر بيئة تنظيمية داعمة متكاملة.</td>
+                                                <td>تطبق إدارة البرنامج الإجراءات الإدارية والحوافز المرتبطة بالسياسات والإجراءات التي تضعها المؤسسة (مثل: تحديد الأدوار والمسؤوليات المرتبطة بالمتابعة التعليمية، وتطبيق قواعد الثبات والحياد الفردية والجماعية، وتطبيق الإجراءات المالية، وتطبيق المساءلة والمسؤولية، وتطبيق الإجراءات الرسمية والمعتمدة للتعامل مع النقص أو الفاقد في القوى البشرية).</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>1-2</strong></td>
+                                                <td>تنفذ إدارة البرنامج آليات وإجراءات واضحة ومتابعة لإدارة العملية التعليمية: التعليم والتعلم بما يضمن جودة في المواد الثقافية.</td>
+                                                <td>تنفذ إدارة البرنامج خطة تشغيلية محددة بزمن لمتابعة المعلم في المواد الثقافية/الأساسية. توجد نماذج محددة ومحدثة ومعلنة لمتابعة وعملية التعليم والتعلم في المواد الثقافية/الأساسية للمعلم (مثل: الالتزام بجدول الحصص والزمن المحدد في جدول الحصص وفقاً للمناهج المعتمدة، استخدام طرق تدريس متنوعة وفقاً للمحتوى، مراعاة الفروق الفردية للطلاب، الالتزام بالحضور والغياب والانضباط في الفصل، ملخص الدرس...). توجد آليات واضحة ومطبوعة لمتابعة عملية تقييم الطلاب في المواد الثقافية/الأساسية وفقاً للقواعد المنظمة. تعقد اجتماعات دورية (مرة شهرياً على الأقل) موثقة لدعم الممارسات الإيجابية ومعالجة السلبيات، واتخاذ الإجراءات التصحيحية اللازمة لتحسين عملية التعليم والتعلم، وتحديد الاحتياجات التدريبية للمعلم.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>1-3</strong></td>
+                                                <td>تنفذ إدارة البرنامج آليات وإجراءات واضحة ومتابعة لإدارة العملية التعليمية: التدريب والتعلم في التخصصات الفنية بما يضمن جودة.</td>
+                                                <td>تنفذ إدارة البرنامج خطة تشغيلية محددة بزمن لمتابعة المعلم/المدرب في (المعرفي/النظري). توجد نماذج محددة ومحدثة ومعلنة لمتابعة وعملية التعليم والتعلم في (المعرفي/النظري) للمعلم (مثل: الالتزام بجدول الحصص والزمن المحدد في جدول الحصص وفقاً للمناهج المعتمدة، استخدام طرق تدريس متنوعة وفقاً للمحتوى، مراعاة الفروق الفردية للطلاب، الالتزام بالحضور والغياب والانضباط في الفصل، ملخص الدرس...). توجد نماذج محددة ومحدثة ومعلنة لمتابعة وعملية التدريب (مثل: تعليمات استخدام الأدوات، تعليمات السلامة والأمن للأدوات، تعليمات السلامة والأمن لأماكن التخزين، تعليمات الوقاية الشخصية، تنظيم وترتيب مكان التدريب، انضباط وحضور الطلاب، تنظيم وترتيب والتخلص من المخلفات...). توجد آليات واضحة ومطبوعة لمتابعة عملية تقييم الطلاب في المواد الفنية المتخصصة وفقاً للقواعد المنظمة. تعقد اجتماعات دورية (مرة شهرياً على الأقل) موثقة لدعم الممارسات الإيجابية ومعالجة السلبيات، واتخاذ الإجراءات التصحيحية اللازمة لتحسين عملية التدريب/أماكن التدريب، وتحديد الاحتياجات التدريبية للمدرب/المعلم.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>1-4</strong></td>
+                                                <td>تتابع إدارة البرنامج توفير التجهيزات والأدوات والمواد المطلوبة، لتنفيذ خطة التعليم والتدريب.</td>
+                                                <td>توجد سجلات حصر ورصد لتوافر الخامات، والأدوات، والمعدات، وفقاً لمتطلبات المناهج المطبقة (النهج التقليدي - المنهجية القائمة على الوحدات). توجد مقاييس لتوفير الخامات والأدوات والمعدات المطلوبة. تتم متابعة توافر الخامات والأدوات والمعدات بشكل دوري ومستمر مع إدارة البرنامج ومسؤول المخازن. تتم متابعة تركيب وتشغيل الأدوات والمعدات بما يتناسب مع سوق العمل.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>1-5</strong></td>
+                                                <td>تتابع إدارة البرنامج خطة الصيانة الدورية للأدوات والمعدات.</td>
+                                                <td>يتابع مشرف البرنامج أعمال الصيانة الدورية للأدوات والمعدات. يتم التواصل مع الجهات المعنية بالتنسيق مع إدارة المؤسسة لتنفيذ أعمال الصيانة. توجد توثيق (سجلات/كروت صيانة) لجميع أعمال الصيانة.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>1-6</strong></td>
+                                                <td>تتابع إدارة البرنامج الصيانة الدورية للغرف التعليمية والإدارية.</td>
+                                                <td>يوجد رصد دوري لجميع أعمال الصيانة للبرنامج: الفصول الدراسية، أماكن التدريب، المخازن، المرافق الصحية، مخازن الأدوات والمعدات، ورش العاملين. يوجد متابعة دورية من مشرف البرنامج وإدارة المؤسسة لتنفيذ الصيانة المطلوبة.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>1-7</strong></td>
+                                                <td>تنفذ إدارة البرنامج آليات لتعزيز مهارات المعلمين والمدربين في بيئة التعليم والتعلم والتقويم.</td>
+                                                <td>يتم تحديد الاحتياجات التدريبية للمعلم/المدرب في الاجتماعات الدورية (الموثقة)، في ضوء: نقاط الضعف والوجهات الواردة من المراجعة والتقييم من زيارات المتابعة والتقييم من قيادة المؤسسة، ومشرف البرنامج (المعرفي/النظري)، ومشرف المواد الثقافية/الأساسية، ومن خلال تحليل ومناقشة نتائج الطلاب. يتم تنفيذ برامج تنمية مهنية على المدى العام وفقاً لجدول زمني محدد، وفقاً لاحتياجات المعلم/المدرب التدريبية، بالتعاون مع مسؤول التدريب بالمؤسسة، وبالتنسيق مع مسؤولي التدريب بالإدارات/المديريات/الجهات المختصة. يوجد توثيق لمتابعة أداء المعلم/المدرب في تنفيذ البرامج التدريبية في ضوء تحديد الاحتياجات التدريبية، وتنفيذ البرامج التدريبية.</td>
+                                            </tr>
+                                        </tbody>
+                                    </table></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الثاني - ملحق برامج -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 11V3H7v4H3v14h8v-4h2v4h8V11h-4ZM7 19H5v-2h2v2Zm0-4H5v-2h2v2Zm0-4H5V9h2v2Zm4 4H9v-2h2v2Zm0-4H9V9h2v2Zm0-4H9V5h2v2Zm4 8h-2v-2h2v2Zm0-4h-2V9h2v2Zm0-4h-2V5h2v2Zm4 12h-2v-2h2v2Zm0-4h-2v-2h2v2Z"/></svg></span>
+                                <span>المعيار الثاني: الموارد والسلامة المهنية</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <div class="table-scroll"><table class="performance-table">
+                                        <thead>
+                                            <tr>
+                                                <th style="width: 10%;">م</th>
+                                                <th style="width: 45%;">المؤشر</th>
+                                                <th style="width: 45%;">الوصف الإرشادي لمستوى الأداء المستهدف</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td><strong>2-1</strong></td>
+                                                <td>يوفر البرنامج الكوادر البشرية المؤهلة والكافية لتعليم وتدريب الطلاب.</td>
+                                                <td>يتوافر العدد الكافي من المعلمين/المدربين المؤهلين، وفقاً لخطة المنهج (مهني، معرفي، ثقافي). يتم سد العجز عن طريق الندب أو التدريب الإضافي (المهني/العملي والمعرفي/النظري).</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>2-2</strong></td>
+                                                <td>تستوفي الفصول الدراسية والغرف الإدارية للبرنامج الإنشائية والتربوية وفقاً لطبيعة البرنامج.</td>
+                                                <td>يوجد عدد مناسب من الفصول الدراسية بما يتناسب مع أعداد طلاب البرنامج. تتناسب الفصول (من حيث المساحات) مع أعداد طلاب البرنامج. تستوفي الفصول الدراسية الخصائص الإنشائية الجيدة (أرضيات، أسقف، حوائط، نوافذ، أبواب) وفقاً للمواصفات القياسية وتقرير الجهات المختصة. تتوافر في الفصول الدراسية الخصائص الصحية المناسبة (الإضاءة والتهوية الجيدة) بما يتناسب مع المساحة. تتناسب الفصول مع المرحلة العمرية للطلاب (بما في ذلك فئة الدمج) واحتياجاتهم ومتطلبات البرنامج. تتناسب الغرف الإدارية مع احتياجات العاملين والمعلمين بالبرنامج من حيث العدد والمساحات. تستوفي الغرف الإدارية الخصائص الإنشائية الجيدة (أرضيات، أسقف، حوائط، نوافذ، أبواب) وفقاً للمواصفات القياسية وتقرير الجهات المختصة. تتوافر في الغرف الإدارية الخصائص الصحية المناسبة: الإضاءة والتهوية الجيدة بما يتناسب مع المساحة. تتناسب الغرف الإدارية مع احتياجات المستخدمين ومتطلبات عملهم للبرنامج.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>2-3</strong></td>
+                                                <td>تستوفي أماكن التدريب وأماكن التخزين الإنشائية والتربوية وفقاً لمتطلبات البرنامج.</td>
+                                                <td>يتناسب عدد أماكن التدريب مع أعداد الطلاب وفقاً لخطة تنفيذ التمارين/التدريبات وتقرير الجهة المختصة. تستوفي أماكن التدريب الخصائص الإنشائية: المساحة، أرضيات، أسقف، ارتفاعات، بما يتناسب مع مكانها بالمبنى أو المؤسسة وفقاً لتقرير الجهة المختصة ومواصفات التشغيل. تتوافر في أماكن التدريب (داخل/خارج المؤسسة) الخصائص الصحية الجيدة: الإضاءة والتهوية بما يتناسب مع طبيعة التمارين/التدريبات وأعداد الطلاب، والبيئة. تتوافر في أماكن التدريب الخصائص اللازمة لفئة الدمج (إن وجد). تتوافر التسهيلات التعليمية الداعمة لاحتياجات البرنامج التعليمية (مثل: المعامل، الحقول التجريبية، المزارع...) بما يتناسب مع أعداد الطلاب. يتناسب عدد أماكن تخزين الأدوات والمعدات مع حجم وأعداد الأدوات والمعدات وفقاً لتقرير الجهة المختصة.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>2-4</strong></td>
+                                                <td>تستوفي الفصول الدراسية والغرف الإدارية وأماكن التدريب والتخزين متطلبات السلامة والصحة المهنية وفقاً لطبيعة البرنامج.</td>
+                                                <td>تتوافر في الفصول الدراسية والغرف الإدارية وأماكن التدريب والتخزين المداخل والمخارج والممرات والسلالم اللازمة بما يتناسب مع أعداد الطلاب والمعلمين والعاملين في حالة الطوارئ. توجد تعليمات معلنة للسلامة المهنية بشكل واضح في الفصول الدراسية والغرف الإدارية وأماكن التدريب والتخزين. تتوافر في جميع المباني الفصول الدراسية والغرف الإدارية وأماكن التدريب والتخزين مخارج الطوارئ اللازمة لاستخدام معدات السلامة والصحة المهنية (مثل: معدات الإنذار، طفايات الحريق، تعليمات خطة الإخلاء والطوارئ...). تتوافر في المباني التي توجد بها أماكن التدريب الخصائص اللازمة لاستخدام معدات السلامة والصحة المهنية الخاصة بالتعامل مع الأدوات والمعدات داخل أماكن التدريب (مثل: تعليمات السلامة المهنية لكل أداة أو جهاز، توضع لوحة إرشادية توضح خطوات العمل الآمنة لكل جهاز أو أداة في مكان واضح ومناسب لطبيعة عمل الأداة أو الجهاز، أدوات الوقاية الشخصية صالحة وصالحة للاستخدام ومتوفرة لجميع الطلاب، يتم الالتزام باستخدامها أثناء التدريب، تتوافر الإسعافات الأولية في الفصول الدراسية والغرف الإدارية وأماكن التدريب والتخزين، يتم الالتزام بتعليمات السلامة المهنية، يتم التخلص الآمن من المخلفات).</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>2-5</strong></td>
+                                                <td>توفر الأدوات والمعدات والمواد الصالحة والكافية لتدريب الطلاب وفقاً لمتطلبات التدريب العملية للبرنامج.</td>
+                                                <td>تتوافر في أماكن التدريب (داخل/خارج المؤسسة) الأدوات، والمعدات، والمواد: (العدد، المواصفات، الصلاحية) بما يتناسب مع أعداد الطلاب ومتطلبات المناهج المطبقة (النهج التقليدي - المنهجية القائمة على الوحدات).</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>2-6</strong></td>
+                                                <td>توفر الخامات الصالحة والكافية لتدريب الطلاب وفقاً لمتطلبات التدريب العملية للبرنامج.</td>
+                                                <td>تتوافر الخامات الصالحة والمناسبة والكافية وفقاً لمتطلبات التمارين/التدريبات العملية وأعداد الطلاب، وفقاً للمناهج المطبقة (النهج التقليدي - المنهجية القائمة على الوحدات). يتم توفير خامات إضافية وفقاً لطبيعة البرنامج والخامات.</td>
+                                            </tr>
+                                        </tbody>
+                                    </table></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الثالث - ملحق برامج -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2H8a2 2 0 0 0-2 2v.5L4 5a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.5l2-1.5a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Zm-2 16H4V7l2-.5V16a2 2 0 0 0 2 2h8v0.5l2 1.5ZM18 16H8V4h10v12Z"/></svg></span>
+                                <span>المعيار الثالث: التعليم والتدريب والتعلم والتقويم</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <div class="table-scroll"><table class="performance-table">
+                                        <thead>
+                                            <tr>
+                                                <th style="width: 10%;">م</th>
+                                                <th style="width: 45%;">المؤشر</th>
+                                                <th style="width: 45%;">الوصف الإرشادي لمستوى الأداء المستهدف</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td><strong>3-1</strong></td>
+                                                <td>يستخدم معلمو المقررات الثقافية/الأساسية استراتيجيات تعليم وتعلم متنوعة تحقق مخرجات التعلم المستهدفة.</td>
+                                                <td>يلتزم معلم المقررات الثقافية/الأساسية بالخطة الزمنية لتنفيذ الوحدات والمقررات. يوجد تخطيط وتحضير محدث للدروس، يراعي معايير التصميم الجيد، والانسجام والتكامل بين عناصر التخطيط وفقاً لنماذج المعلم ودليل المعايير المعتمدة. يتم تنفيذ استراتيجيات تعليم وتعلم متنوعة بما يحقق مشاركة فعالة للطلاب وفقاً لطبيعة ومحتوى الدرس. يتم تشجيع الطلاب على التعلم الذاتي من خلال استخدام مصادر معرفة متعددة (مطبوعة/إلكترونية).</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>3-2</strong></td>
+                                                <td>يستخدم المعلمون/المقيمون استراتيجيات تعليم وتعلم متنوعة بما يكتسب الطالب المعارف المطلوبة.</td>
+                                                <td>يلتزم معلم التخصص (المعرفي/النظري) بجدول الزمن لتنفيذ الوحدات والمقررات. يوجد تخطيط وتحضير محدث للدروس، يراعي معايير التصميم الجيد، والانسجام والتكامل بين عناصر التخطيط وفقاً لنماذج المعلم المعتمدة بالتنسيق مع المعلم المهني. يتم تنفيذ استراتيجيات تعليم وتعلم متنوعة بما يحقق مشاركة فعالة للطلاب وفقاً لطبيعة ومحتوى الدرس. يتم تشجيع الطلاب على التعلم الذاتي من خلال استخدام مصادر معرفة متعددة، مع تقديم التغذية الراجعة لكل طالب للتأكد من اكتسابهم المعرفة.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>3-3</strong></td>
+                                                <td>يستخدم المقيمون/المدربون استراتيجيات وبيئات تدريب متنوعة بما يكتسب الطالب المهارات المطلوبة.</td>
+                                                <td>يوجد انضباط للتدريبات المهنية وفقاً للإطار العام والخطة للمنهج التقليدي/المنهج القائم على الوحدات بالتنسيق مع المعلم المعرفي/النظري. يتم التخطيط والتحضير وفقاً لمتطلبات التدريب العملي/الوحدة بما يحقق مخرجات كل وحدة بشكل مرن يتناسب مع طبيعة التدريب/الوحدة. يتم توظيف الأدوات والمواد والخامات بما يضمن تدريب الطالب على المهارة المطلوبة وفقاً لمنهجية البرنامج/الوحدة. يتم التأكد من اكتساب مخرجات المهارة المطلوبة من خلال استخدام الأدوات والمعدات والخامات، وتنفيذ المهارات العملية لكل وحدة، مع تقديم التغذية الراجعة المناسبة لكل طالب لتحسين أدائهم المهني.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>3-4</strong></td>
+                                                <td>يستخدم معلمو المقررات الثقافية/الأساسية أساليب تقويم متنوعة وملائمة لقياس مخرجات التعلم المستهدفة.</td>
+                                                <td>يتم استخدام مهام متعددة، واختبارات التحصيل (تحريرية، شفهية، ملف إنجاز، مشاريع...) بشكل مستمر لقياس مخرجات التعلم في المقررات الثقافية/الأساسية. يطبق المعلم أنماط التقويم المتعددة، مثل: التقويم النهائي، والتكويني، والتشخيصي، لدعم عملية التعلم.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>3-5</strong></td>
+                                                <td>يطبق المقيم/المدرب أدوات التقويم وفقاً لمتطلبات البرنامج.</td>
+                                                <td>يستخدم المعلم/المقيم أدوات تقييم متنوعة مثل: اختبارات التحصيل التحريرية والشفهية، مهام الأداء، بطاقات الملاحظة... لقياس مخرجات التعلم المهنية والعملية وفقاً لمتطلبات البرنامج.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>3-6</strong></td>
+                                                <td>يطبق نظام واضح وعادل لإدارة الامتحانات والتقييمات وفقاً للمناهج/البرامج المطبقة (النهج التقليدي).</td>
+                                                <td>يطبق البرنامج القواعد والإجراءات الخاصة بالامتحانات الفصلية/الشهرية/السنوية في المواد الثقافية/النظرية وفقاً لنظام التقويم/لائحة الامتحانات. يطبق البرنامج القواعد والإجراءات الخاصة بتقييم المواد الفنية المتخصصة/الوحدات وفقاً لنظام التقويم/لائحة الامتحانات. يتم تفعيل الإجراءات التي تضعها المؤسسة لضمان عدالة تقييم الطلاب. يتم تفعيل الإجراءات الخاصة بتأمين نتائج الامتحانات والحفاظ على سرية الأسئلة. يتم تقديم التغذية الراجعة عن نتائج الاختبارات والتقييمات. يتم التعامل مع الشكاوى/التظلمات من الطلاب وفقاً للوائح والقوانين.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>3-7</strong></td>
+                                                <td>يتم تحليل نتائج الطلاب وتقييم إنجازاتهم، لدعم وتحسين عملية التعلم وتدريب الطلاب.</td>
+                                                <td>يحلل المعلمون نتائج أداء الطلاب في المواد الثقافية/الأساسية لكل فصل دراسي، وتصنيفهم وفقاً لنسب النجاح وفئات الدرجات. تتم متابعة ومناقشة النتائج مع مشرف المادة في نهاية كل فصل دراسي على الأقل لتحديد أسباب التحسن/الانخفاض في نسب النجاح. يحلل المعلمون نتائج أداء الطلاب في المواد الفنية المتخصصة لكل فصل دراسي، وتصنيفهم وفقاً لنسب النجاح/نسب اجتزاء كل وحدة. تتم مناقشة هذه النتائج مع مشرف البرنامج (المعرفي - العملي) مع فريق ضمان الجودة، وأولياء الأمور، والإخصائيين، لتحديد أسباب التحسن/الانخفاض في نسب النجاح/اجتزاء كل وحدة. يوجد تعاون بين المعلمين المعرفيين/النظريين والمهنيين، وأولياء الأمور، وفريق ضمان الجودة بالبرنامج عند تحليل نتائج الطلاب.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>3-8</strong></td>
+                                                <td>يقدم البرنامج الدعم والإرشاد الأكاديمي للطلاب لتحسين أدائهم.</td>
+                                                <td>يوجد حصر لحالات الطلاب: المتفوقين، ذوي الاحتياجات الخاصة (إن وجد)، ذوي صعوبات التعلم، ذوي المشكلات الاقتصادية والاجتماعية والسلوكية. يوجد متابعة مع إدارة المؤسسة وأولياء الأمور والإخصائيين للحد من أسباب الغياب والانقطاع (توفير خدمات الدعم التعليمي، أنشطة جذابة، خطابات إنذار، الدعم الاجتماعي والنفسي، المشورة الفنية وفقاً لائحة الانضباط للطلاب). يوجد متابعة مع المعلمين/المدربين للطلاب المتأخرين دراسياً (حصص تقوية...)، ورصد مستمر لمتابعة التحسن. توجد خطة لرعاية طلاب الدمج بالبرنامج من خلال التعاون مع المعلمين في مراعاة الفروق الفردية في التعليم والتدريب. يوجد متابعة مع الإخصائي النفسي والاجتماعي لخدمات الدعم والإرشاد للحالات الاقتصادية والاجتماعية والسلوكية. تتم متابعة الطلاب المتفوقين والمبدعين والمكفوفين من خلال البرنامج والإرشاد الأكاديمي ومشرف النشاط الاجتماعي.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>3-9</strong></td>
+                                                <td>تطبق آليات وأنشطة مختلفة لتسهيل الانتقال إلى سوق العمل.</td>
+                                                <td>يطبق البرنامج أنشطة وآليات متنوعة لتسهيل الانتقال إلى سوق العمل، مثل: جلسات الإرشاد لمساعدة الطلاب على اختيار التخصص، زيارات الأماكن والمواقع للعمل، حصص ريادة الأعمال، التدريب في مواقع العمل، تعلم مهارات... (التوظيف). تعقد اجتماعات دورية موثقة، إدارة البرنامج وإدارة المؤسسة وفريق ضمان الجودة، لتقييم فعالية الشراكات وربط سوق العمل، التوجيه والإرشاد المهني، ريادة الأعمال، التوظيف.</td>
+                                            </tr>
+                                        </tbody>
+                                    </table></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- المعيار الرابع - ملحق برامج -->
+                        <div class="sub-accordion">
+                            <div class="sub-accordion-header">
+                                <span class="sub-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.65 6.35A7.96 7.96 0 0 0 12 4a8 8 0 0 0-8 8 8 8 0 0 0 8 8c3.73 0 6.84-2.55 7.73-6h-2.08a6 6 0 1 1-1.49-6.16L13 11h7V4l-2.35 2.35Z"/></svg></span>
+                                <span>المعيار الرابع: ضمان جودة البرنامج والتحسين المستمر</span>
+                                <div class="arrow">
+                                    <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sub-accordion-content">
+                                <div class="sub-accordion-content-inner">
+                                    <div class="table-scroll"><table class="performance-table">
+                                        <thead>
+                                            <tr>
+                                                <th style="width: 10%;">م</th>
+                                                <th style="width: 45%;">المؤشر</th>
+                                                <th style="width: 45%;">الوصف الإرشادي لمستوى الأداء المستهدف</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td><strong>4-1</strong></td>
+                                                <td>يطبق البرنامج نظم وإجراءات لضمان الجودة تتسق مع نظام ضمان الجودة بالمؤسسة.</td>
+                                                <td>يوجد بالبرنامج مدرب من فريق ضمان الجودة يتسق مع نظام ضمان الجودة بالمؤسسة، بالتنسيق مع فريق ضمان الجودة بالمؤسسة، بأدوار ومسؤوليات واضحة ومعلنة. يتم استخدام أدوات مناسبة لقياس الأداء، واستطلاع آراء المستفيدين (الطلاب، أولياء الأمور، المجالس الحاكمة، شركاء من أماكن وسوق العمل...) حول جودة التدريب بالبرنامج. توجد آلية واضحة ومعلنة بالتعاون مع فريق ضمان الجودة بالمؤسسة لجمع الشكاوى والتظلمات من جميع المستفيدين، وتوثيقها، والإجراءات التي اتخذت تجاه الشكاوى أو التظلمات. يتم الاستفادة من تحليل نتائج استطلاعات الرأي والشكاوى في وضع خطط التحسين لعمليتي التعليم والتدريب، وأنشطة تسهيل الانتقال إلى سوق العمل للطلاب.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>4-2</strong></td>
+                                                <td>تنفذ إدارة البرنامج تقويم ذاتي سنوي للبرنامج في ضوء معايير اعتماد البرامج.</td>
+                                                <td>توجد خطة مفعلة لإجراء التقويم الذاتي للبرنامج، وتشمل جميع معايير اعتماد البرامج، وتحدد الأدوار والتوقيتات، وتتم مناقشتها مع إدارة المؤسسة لتحديد أولويات التحسين. تتوافر بالبرنامج تقارير التقويم الذاتي السابقة، محددة فيها نقاط القوة ونقاط الضعف التي تحتاج إلى تحسين.</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>4-3</strong></td>
+                                                <td>تنفذ إدارة البرنامج خطط التحسين المستمر في ضوء نتائج التقويم الذاتي.</td>
+                                                <td>تتوافر بالبرنامج خطط تحسين موثقة، ومحدثة ودقيقة، ومرتبطة بنتائج التقويم الذاتي، وأولويات التحسين. تنفذ إدارة البرنامج خطط التحسين المستمر بمشاركة جميع العاملين بالبرنامج، وفقاً للتوقيتات المحددة بها، مع توثيق ما تم تنفيذه من أنشطة التحسين. تتم متابعة وتقييم تنفيذ خطط التحسين للبرنامج، وتقديم التغذية الراجعة واتخاذ الإجراءات التصحيحية لمعالجة فجوات الأداء.</td>
+                                            </tr>
+                                        </tbody>
+                                    </table></div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ملحق 2 - المصطلحات -->
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <div class="accordion-title">
+                        <span class="accordion-number">6</span>
+                        <span>ملحق (2): المصطلحات والمفاهيم</span>
+                    </div>
+                    <div class="arrow">
+                        <svg viewBox="0 0 24 24"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+                    </div>
+                </div>
+                <div class="accordion-content">
+                    <div class="accordion-content-inner">
+                        <div class="content-section">
+                            <p>يضم هذا الملحق مجموعة من المصطلحات والمفاهيم الأساسية المستخدمة في الوثيقة، وذلك لتوحيد الفهم وتوضيح المعاني الدقيقة للمفاهيم الواردة في معايير ومؤشرات الاعتماد البرامجي.</p>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">1</span>إدارة الفصل</div>
+                            <div class="term-definition">مجموعة من الأنشطة التي يسعى من خلالها المعلم إلى خلق بيئة تعلم إيجابية، وتوفير جو من العلاقات الإيجابية والتواصل بين المعلم والطلاب، داخل حجرة الفصل.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">2</span>أصحاب المصلحة</div>
+                            <div class="term-definition">كافة الأفراد والمؤسسات والجهات التي لها اهتمام أو مصلحة في المؤسسة التعليمية، ويقصد بهم: الطلاب، وأولياء الأمور، والمعلمون، والعاملون بالمؤسسة، أو أفراد المجتمع، أو مؤسسات المجتمع المدني الذين يتعاملون مع المؤسسة، سواء كانوا مستهلكين لخدماتها أو يقومون بتوفير أماكن للتدريب.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">3</span>الاعتماد البرامجي</div>
+                            <div class="term-definition">إقرار الهيئة باستيفاء البرنامج التعليمي أو التدريبي مستوى معين من معايير الجودة وفقاً لأحكام قانون إنشاء الهيئة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">4</span>الاعتماد المؤسسي</div>
+                            <div class="term-definition">إقرار الهيئة باستيفاء المؤسسة التعليمية أو التدريبية مستوى معين من معايير الجودة وفقاً لأحكام قانون إنشاء الهيئة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">5</span>الأنشطة التربوية</div>
+                            <div class="term-definition">الممارسة التعليمية التي يمكن من خلالها توظيف الطاقات والقدرات الكامنة لدى الطلاب بما ينمي معارفهم وقدراتهم واتجاهاتهم، ومنها أنشطة مصاحبة داخل الفصل، وأنشطة أخرى خارجيه.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">6</span>البرامج التعليمية</div>
+                            <div class="term-definition">المناهج والبرامج والأنشطة في مجال التعليم الفني التي تهدف إلى إكساب الطلاب المهارات والمعارف اللازمة للحصول على مهارة معينة، وتمنح شهادة مؤهل بعد استيفاء متطلبات البرنامج.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">7</span>التحقق</div>
+                            <div class="term-definition">عملية التأكد من الحفاظ على نظم التقييم وضمانها، وقد يكون التحقق داخلياً أو خارجياً.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">8</span>التعلم المتمركز حول المتعلم</div>
+                            <div class="term-definition">التعلم الذي يقوم على نشاط المتعلم، ويركز على احتياجاته، ويهتم بتقديم خبرات تعليمية تلائم الفروق الفردية بين المتعلمين، مع مراعاة ميولهم واهتماماتهم.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">9</span>التقويم الذاتي</div>
+                            <div class="term-definition">مجموعة الخطوات الإجرائية التي يقوم بها أفراد المجتمع المدرسي لتقييم مؤسستهم؛ وذلك اعتماداً على معايير الجودة والاعتماد، من خلال جمع البيانات عن الأداء في الوضع الحالي، ومقارنته بمعايير الجودة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">10</span>التقويم التجميعي</div>
+                            <div class="term-definition">هو "التقويم الختامي" ويعرف بأنه عملية قياس وتقويم ما اكتسبه الطالب من معارف ومهارات في نهاية (فصل دراسي، وحدة دراسية، برنامج) بهدف إصدار حكم نهائي على مستوى الطالب في هذه الوحدة أو البرنامج الدراسي، وتحديد مستواه النهائي.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">11</span>التقويم التكويني</div>
+                            <div class="term-definition">عملية تقييم تتم خلال العملية التعليمية بهدف توجيه وتحسين تعلم الطالب، وليس فقط إصدار حكم على أدائه، وتوفير معلومات تغذية راجعة تساعد في اتخاذ قرارات فورية في تعديل استراتيجيات التدريس والتعلم، وتعزيز التحسين المستمر.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">12</span>تقييم الوحدة</div>
+                            <div class="term-definition">عملية جمع الأدلة للحكم على وحدة/متعلم وفقاً لمعايير محددة؛ لتحديد ما إذا كان الشخص قد حقق المعيار أو الهدف أم لا.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">13</span>تيسير الانتقال لسوق العمل</div>
+                            <div class="term-definition">عملية تطوير المهارات والقدرات الأساسية اللازمة للنجاح والحصول على فرصة عمل مناسبة، والاحتفاظ بها، من خلال تنفيذ أنشطة وخدمات لاكتساب الخبرة، والحفاظ عليها، والتعلم فيها، وتطوير مهارات للتكيف مع متطلبات سوق العمل باستمرار.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">14</span>الكفاءة</div>
+                            <div class="term-definition">القدرة على تطبيق المعارف والمهارات والاتجاهات في مجال محدد أو مهنة معينة وفقاً لمعايير محددة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">15</span>الجودة</div>
+                            <div class="term-definition">مجموعة الإجراءات والمعايير التي تهدف إلى تحسين البيئة التعليمية والتدريبية لاحتياجات المجتمع والمعلمين والمتعلمين وسوق العمل.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">16</span>خطة التحسين</div>
+                            <div class="term-definition">تصور مستقبلي لمجموعة من العمليات والإجراءات التي تقوم بها المؤسسة التعليمية خلال فترة زمنية محددة، تستخدم فيها الموارد البشرية والمادية المتاحة؛ للتغلب على نقاط الضعف، وتعزيز نقاط القوة، وتسجل في وثيقة تتضمن جميع البيانات والوثائق.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">17</span>الدمج</div>
+                            <div class="term-definition">يقصد به تمكين المتعلمين ذوي الإعاقة التعليمية البسيطة والمتوسطة في الفصول الدراسية مع المتعلمين العاديين، وتشرف المؤسسة على اكتشاف ذوي الإعاقة التعليمية أثناء دراستهم للمناهج الدراسية التي يدرسها المتعلم العادي، من خلال خطط فردية علاجية تراعي فيها الفروق الفردية لهؤلاء المتعلمين.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">18</span>الرسالة</div>
+                            <div class="term-definition">بيان واضح وموجز يحدد الغرض الأساسي من وجود المؤسسة، وكيفية تقديم منتجاتها أو خدماتها، وتعكس قيم المؤسسة وتوجهاتها الاستراتيجية وتساهم في توحيد الجهود نحو تحقيق أهدافها.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">19</span>الرؤية</div>
+                            <div class="term-definition">بيان وصفي تطلعي للمستقبل يقدم صورة لما تسعى المؤسسة لتحقيقه، وتعمل على الوصول إليه في المستقبل.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">20</span>شهادة الاعتماد</div>
+                            <div class="term-definition">الوثيقة التي تصدر عن الهيئة وتعكس استيفاء المؤسسة أو البرنامج للمتطلبات والمواصفات المحلية والدولية المبنية على منهجية الاعتماد الصادرة من الهيئة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">21</span>مصدر التحقق/الدليل/الشاهد</div>
+                            <div class="term-definition">مصدر يمكن الاعتماد عليه في الحكم على الأداء وتمثل في الأدلة المسموعة والمرئية والمحسوسة التي يجب أن يبحث عنها المراجع ويأخذها في اعتباره عند إجراء المراجعة الخارجية للاعتماد، وأبرزها: قواعد الأدلة والشواهد، محاضر الاجتماعات، التقارير السنوية، نتائج التقويم، سجلات المتابعة والغياب، إجراء مقابلات وعمليات وتقويم... إلخ.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">22</span>منهجية الأدلة والشواهد</div>
+                            <div class="term-definition">المصادر والأدلة التي يمكن الاعتماد عليها عند الحكم، والتي تتمثل في استخدام معايير تقدير، مثل: التقارير السنوية، محاضر الاجتماعات، محاضر لجان، نتائج تقييم مخرجات التعلم، السجلات المختلفة: الحضور والغياب... إلخ؛ للتحقق من استيفاء المؤسسة للممارسة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">23</span>ضمان الجودة</div>
+                            <div class="term-definition">مجموعة الإجراءات التي ترصد استيفاء معايير الجودة لجميع عناصر العملية التعليمية والتدريبية لتلبية احتياجات المجتمع والمعلمين والمتعلمين وسوق العمل.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">24</span>الفضاءات التعليمية</div>
+                            <div class="term-definition">تمثل كل مكان داخل المؤسسة يتم فيه إجراء نشاط تعليمي، وتشمل فصول دراسية ومعامل وورش وملاعب وغرف المعلمين والإداريين ودورات المياه.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">25</span>المقيم الخارجي</div>
+                            <div class="term-definition">شخص متخصص ومدرس ومسؤول عن التأكد من تطبيق معايير التقييم بشكل موحد ومتسق.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">26</span>مستوى الأداء المستهدف</div>
+                            <div class="term-definition">هو الحد الأدنى المقبول أو المستوى المرغوب فيه للأداء الذي تحدده الهيئة كأساس للحكم على كفاءته وجودته، وقياس مدى تحقق المؤشرات.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">27</span>المؤشرات</div>
+                            <div class="term-definition">عبارات تستخدم للملاحظة والقياس، توضح مدى التقدم نحو تحقيق المعيار.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">28</span>مخرجات التعلم</div>
+                            <div class="term-definition">جملة تصف بدقة ما يجب أن يكون الطالب قادراً على أدائه بعد الانتهاء من عملية تعليمية معينة.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">29</span>المراجعة</div>
+                            <div class="term-definition">عملية منظمة ومستقلة وموثقة للحصول على أدلة موضوعية وتقييمها بشكل منهجي لتحديد مدى استيفاء موضوع التقييم لمعايير الاعتماد.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">30</span>المساءلة</div>
+                            <div class="term-definition">هي النظام الذي يقوم على مبادئ الشفافية والوضوح والإفصاح عن المعلومات، والذي بموجبه تتحمل المؤسسة مسؤولية أداء المهام الموكلة إليها، والالتزام بإنجازها على أكمل وجه، وتتحمل تبعات تقصيرها في أدائها.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">31</span>المشاركة المجتمعية</div>
+                            <div class="term-definition">تفاعل المؤسسة مع مؤسسات المجتمع المحيط بها، والمشاركة في تلبية احتياجات المجتمع.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">32</span>معايير الاعتماد</div>
+                            <div class="term-definition">الشروط التي تحددها الهيئة بمشاركة الجهات المعنية، استناداً إلى المعايير الدولية وبما يتناسب مع المتطلبات المحلية.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">33</span>المقارنة المرجعية</div>
+                            <div class="term-definition">عملية مقارنة الأداء بأفضل الممارسات العالمية لتحديد الفجوات ووضع خطط للتحسين.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">34</span>مؤسسات المجتمع المدني</div>
+                            <div class="term-definition">مؤسسات مستقلة تنشأ بمبادرة من مجموعة من الأفراد، وتعمل في إطار قانوني لتحقيق أهداف معينة، وتسعى لخدمة المجتمع.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">35</span>نظام إدارة الجودة</div>
+                            <div class="term-definition">هو النظم الداخلية بالمؤسسة وما يصاحبها من إجراءات وأنشطة إدارة الجودة المرتبطة بالقدرة المؤسسية والفاعلية التعليمية.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">36</span>وحدة التدريب</div>
+                            <div class="term-definition">هي الوحدة المسؤولة عن إدارة الجودة والتدريب بالمؤسسة، وتقوم بالتخطيط والدعم الفني للمؤسسة لتحقيق مستوى معتمد من الممارسات التطبيقية.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">37</span>وحدة المهارات</div>
+                            <div class="term-definition">هي أصغر مكون من مكونات برنامج التعليم والتدريب الفني، والتي يتم تحديدها في شكل مهني، وتتكون من مجموعة من المعارف والمهارات والاتجاهات المرتبطة بها ومعايير الأداء ومخرجات التعلم.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">38</span>نظام إدارة الجودة</div>
+                            <div class="term-definition">هو النظم الداخلية بالمؤسسة وما يصاحبها من إجراءات وأنشطة إدارة الجودة المرتبطة بالقدرة المؤسسية والفاعلية التعليمية.</div>
+                        </div>
+
+                        <div class="term-card">
+                            <div class="term-title"><span class="term-number">39</span>التحسين المستمر</div>
+                            <div class="term-definition">تطوير الأداء بشكل مستمر من خلال مراجعة العمليات وتحديد الفجوات ووضع خطط للتحسين.</div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+  </main>
+</div>
+
+<!-- Mobile TOC FAB + Drawer -->
+<button class="toc-fab" id="tocFab" type="button" aria-label="فهرس المحتويات">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 6h18v2H3V6Zm0 5h18v2H3v-2Zm0 5h12v2H3v-2Z"/></svg>
+</button>
+<div class="toc-overlay" id="tocOverlay"></div>
+<div class="toc-drawer" id="tocDrawer">
+  <div class="toc-drawer-head">
+    <div class="toc-title" id="tocTitleLabelMobile">محتويات القسم</div>
+    <button class="toc-drawer-close" id="tocDrawerClose" type="button" aria-label="إغلاق">✕</button>
+  </div>
+  <ul class="toc-list" id="tocListMobile"></ul>
+</div>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" type="button" aria-label="العودة إلى الأعلى">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-seal" aria-hidden="true">
+    <img src="./logo.jpg" style="width: 100%; height: 100%;border-radius: 50% ;" alt="logo">    </div>
+</div>
+  <p class="footer-org">الهيئة المصرية لضمان جودة التعليم والاعتماد في التعليم الفني والتقني والتدريب المهني (إتقان)</p>
+  <p>© 2026 - الإصدار الأول | جميع الحقوق محفوظة</p>
+  <p>الوحدة المركزية لتحسين وضمان جودة التعليم الفني - نظام متمكن يقود إلى التميز</p>
+  <p class="footer-fine">تم تطوير هذا الدليل التفاعلي لتسهيل الاطلاع على معايير ومؤشرات الاعتماد</p>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ============ Section data: built from DOM for TOC ============ */
+  const sections = {
+    institutions: { label: 'محتويات قسم المؤسسات', tabBtn: null },
+    programs: { label: 'محتويات قسم البرامج', tabBtn: null }
+  };
+
+  function buildTOC(sectionId){
+    const section = document.getElementById(sectionId);
+    if(!section) return [];
+    const items = [];
+    section.querySelectorAll(':scope > .accordion-item').forEach((item, idx) => {
+      const numEl = item.querySelector('.accordion-number');
+      const titleEl = item.querySelector('.accordion-title > span:last-child');
+      items.push({
+        id: item.id || (item.id = 'acc-' + sectionId + '-' + idx),
+        num: numEl ? numEl.textContent.trim() : String(idx),
+        title: titleEl ? titleEl.textContent.trim() : ''
+      });
+    });
+    return items;
+  }
+
+  function renderTOC(sectionId){
+    const items = buildTOC(sectionId);
+    const listDesktop = document.getElementById('tocList');
+    const listMobile = document.getElementById('tocListMobile');
+    const labelDesktop = document.getElementById('tocTitleLabel');
+    const labelMobile = document.getElementById('tocTitleLabelMobile');
+    const label = sections[sectionId] ? sections[sectionId].label : '';
+    labelDesktop.textContent = label;
+    labelMobile.textContent = label;
+
+    [listDesktop, listMobile].forEach(list => {
+      list.innerHTML = '';
+      items.forEach(it => {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.className = 'toc-link';
+        a.href = '#' + it.id;
+        a.dataset.target = it.id;
+        a.innerHTML = '<span class="toc-num">' + it.num + '</span><span>' + it.title + '</span>';
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+    });
+  }
+
+  /* ============ Section / Tab switching ============ */
+  const navTabs = document.querySelectorAll('.nav-tab');
+  const sectionEls = document.querySelectorAll('.section');
+
+  function showSection(sectionId, pushScroll){
+    sectionEls.forEach(s => s.classList.toggle('active', s.id === sectionId));
+    navTabs.forEach(t => t.classList.toggle('active', t.dataset.section === sectionId));
+    renderTOC(sectionId);
+    if(pushScroll){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    // re-run search filter on newly shown section
+    applySearch(searchInput.value);
+  }
+
+  navTabs.forEach(tab => {
+    tab.addEventListener('click', () => showSection(tab.dataset.section, true));
+  });
+
+  /* ============ Main accordion ============ */
+  function wireAccordionHeader(header){
+    header.addEventListener('click', function(){
+      const content = this.nextElementSibling;
+      const isActive = this.classList.contains('active');
+      const currentSection = this.closest('.section');
+
+      currentSection.querySelectorAll(':scope > .accordion-item > .accordion-header').forEach(h => {
+        h.classList.remove('active');
+        h.nextElementSibling.style.maxHeight = null;
+      });
+
+      if(!isActive){
+        this.classList.add('active');
+        content.style.maxHeight = content.scrollHeight + 'px';
+        setTimeout(() => { this.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120);
+        setTimeout(() => { content.style.maxHeight = content.scrollHeight + 'px'; }, 320);
+      }
+    });
+  }
+  document.querySelectorAll('.accordion-header').forEach(wireAccordionHeader);
+
+  /* ============ Sub accordion ============ */
+  function wireSubAccordionHeader(header){
+    header.addEventListener('click', function(e){
+      e.stopPropagation();
+      const content = this.nextElementSibling;
+      this.classList.toggle('active');
+
+      if(this.classList.contains('active')){
+        content.style.maxHeight = content.scrollHeight + 'px';
+      } else {
+        content.style.maxHeight = null;
+      }
+
+      const parentContent = this.closest('.accordion-content');
+      if(parentContent){
+        setTimeout(() => { parentContent.style.maxHeight = parentContent.scrollHeight + 'px'; }, 60);
+      }
+    });
+  }
+  document.querySelectorAll('.sub-accordion-header').forEach(wireSubAccordionHeader);
+
+  /* ============ TOC click -> open + scroll ============ */
+  document.addEventListener('click', function(e){
+    const link = e.target.closest('.toc-link');
+    if(!link) return;
+    e.preventDefault();
+    const id = link.dataset.target;
+    const target = document.getElementById(id);
+    if(!target) return;
+    const header = target.querySelector(':scope > .accordion-header');
+    if(header && !header.classList.contains('active')){
+      header.click();
+    } else {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    closeMobileDrawer();
+  });
+
+  /* ============ Active TOC highlighting on scroll ============ */
+  let scrollTicking = false;
+  function updateActiveTOC(){
+    const activeSection = document.querySelector('.section.active');
+    if(!activeSection) return;
+    const items = activeSection.querySelectorAll(':scope > .accordion-item');
+    let currentId = null;
+    const probeY = 150;
+    items.forEach(item => {
+      const rect = item.getBoundingClientRect();
+      if(rect.top <= probeY) currentId = item.id;
+    });
+    document.querySelectorAll('.toc-link').forEach(link => {
+      link.classList.toggle('active', link.dataset.target === currentId);
+    });
+  }
+  window.addEventListener('scroll', function(){
+    if(!scrollTicking){
+      requestAnimationFrame(() => { updateActiveTOC(); scrollTicking = false; });
+      scrollTicking = true;
+    }
+    toggleBackToTop();
+  }, { passive: true });
+
+  /* ============ Back to top ============ */
+  const backToTop = document.getElementById('backToTop');
+  function toggleBackToTop(){
+    backToTop.classList.toggle('show', window.scrollY > 480);
+  }
+  backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  /* ============ Mobile TOC drawer ============ */
+  const tocFab = document.getElementById('tocFab');
+  const tocOverlay = document.getElementById('tocOverlay');
+  const tocDrawer = document.getElementById('tocDrawer');
+  const tocDrawerClose = document.getElementById('tocDrawerClose');
+
+  function openMobileDrawer(){
+    tocOverlay.classList.add('show');
+    tocDrawer.classList.add('show');
+  }
+  function closeMobileDrawer(){
+    tocOverlay.classList.remove('show');
+    tocDrawer.classList.remove('show');
+  }
+  tocFab.addEventListener('click', openMobileDrawer);
+  tocOverlay.addEventListener('click', closeMobileDrawer);
+  tocDrawerClose.addEventListener('click', closeMobileDrawer);
+
+  /* ============ Dark mode ============ */
+  const darkToggle = document.getElementById('darkToggle');
+  const darkLabel = document.getElementById('darkLabel');
+  function setDark(on){
+    document.body.classList.toggle('dark', on);
+    darkToggle.setAttribute('aria-pressed', String(on));
+    darkLabel.textContent = on ? 'الوضع النهاري' : 'الوضع الليلي';
+    try { localStorage.setItem('etqan-dark', on ? '1' : '0'); } catch(err){}
+  }
+  let savedDark = '0';
+  try { savedDark = localStorage.getItem('etqan-dark') || '0'; } catch(err){}
+  setDark(savedDark === '1');
+  darkToggle.addEventListener('click', () => setDark(!document.body.classList.contains('dark')));
+
+  /* ============ Print ============ */
+  document.getElementById('printBtn').addEventListener('click', () => {
+    document.querySelectorAll('.accordion-content').forEach(c => { c.style.maxHeight = 'none'; });
+    setTimeout(() => window.print(), 80);
+  });
+
+  /* ============ Search ============ */
+  const searchInput = document.getElementById('searchInput');
+  const searchClear = document.getElementById('searchClear');
+  const searchCount = document.getElementById('searchCount');
+
+  const SEARCHABLE_SELECTOR = '.accordion-item, .sub-accordion, .term-card, .indicator, tr';
+
+  function clearHighlights(root){
+    root.querySelectorAll('mark.hit').forEach(m => {
+      const parent = m.parentNode;
+      parent.replaceChild(document.createTextNode(m.textContent), m);
+      parent.normalize();
+    });
+  }
+
+  function highlightText(node, query){
+    if(node.nodeType === Node.TEXT_NODE){
+      const text = node.textContent;
+      const idx = text.toLowerCase().indexOf(query);
+      if(idx === -1) return false;
+      const frag = document.createDocumentFragment();
+      let lastIndex = 0;
+      let i = idx;
+      let found = false;
+      const lower = text.toLowerCase();
+      while(i !== -1){
+        found = true;
+        frag.appendChild(document.createTextNode(text.slice(lastIndex, i)));
+        const mark = document.createElement('mark');
+        mark.className = 'hit';
+        mark.textContent = text.slice(i, i + query.length);
+        frag.appendChild(mark);
+        lastIndex = i + query.length;
+        i = lower.indexOf(query, lastIndex);
+      }
+      frag.appendChild(document.createTextNode(text.slice(lastIndex)));
+      if(found) node.parentNode.replaceChild(frag, node);
+      return found;
+    }
+    if(node.nodeType === Node.ELEMENT_NODE && node.tagName !== 'MARK' && node.tagName !== 'SCRIPT' && node.tagName !== 'STYLE'){
+      let any = false;
+      Array.from(node.childNodes).forEach(child => {
+        if(highlightText(child, query)) any = true;
+      });
+      return any;
+    }
+    return false;
+  }
+
+  let searchDebounce;
+  searchInput.addEventListener('input', () => {
+    clearTimeout(searchDebounce);
+    searchClear.classList.toggle('show', searchInput.value.length > 0);
+    searchDebounce = setTimeout(() => applySearch(searchInput.value), 150);
+  });
+
+  searchClear.addEventListener('click', () => {
+    searchInput.value = '';
+    searchClear.classList.remove('show');
+    applySearch('');
+    searchInput.focus();
+  });
+
+  function applySearch(rawQuery){
+    const query = rawQuery.trim().toLowerCase();
+    const activeSection = document.querySelector('.section.active');
+    if(!activeSection) return;
+
+    // clear old highlights & visibility across whole active section
+    clearHighlights(activeSection);
+    activeSection.querySelectorAll('.is-search-hidden').forEach(el => el.classList.remove('is-search-hidden'));
+    activeSection.querySelectorAll('.no-results').forEach(el => el.remove());
+
+    if(query === ''){
+      searchCount.textContent = '';
+      // collapse everything back to closed state is not necessary; leave as-is
+      return;
+    }
+
+    let matchCount = 0;
+    const topItems = activeSection.querySelectorAll(':scope > .accordion-item');
+
+    topItems.forEach(item => {
+      // search at the indicator / term-card / table-row / paragraph level for granularity
+      const granularNodes = item.querySelectorAll('.indicator, .term-card, .content-section p, .content-section li, tbody tr, .sub-accordion-header span:last-child');
+      let itemHasMatch = false;
+
+      // Always check granular leaf nodes first
+      const leafSelectors = item.querySelectorAll('.indicator, .term-card, tbody tr');
+      let anyLeaf = leafSelectors.length > 0;
+
+      if(anyLeaf){
+        leafSelectors.forEach(leaf => {
+          const text = leaf.textContent.toLowerCase();
+          if(text.includes(query)){
+            itemHasMatch = true;
+            matchCount += highlightText(leaf, query) ? 1 : 0;
+            leaf.classList.remove('is-search-hidden');
+          } else {
+            leaf.classList.add('is-search-hidden');
+          }
+        });
+      }
+
+      // also check plain paragraphs/headings/intro text not inside leaf items
+      const textBlocks = item.querySelectorAll('.content-section p, .content-section li, .content-section h3, .sub-accordion-header span:last-child, .accordion-title span:last-child');
+      textBlocks.forEach(block => {
+        if(block.closest('.indicator') || block.closest('.term-card')) return;
+        const text = block.textContent.toLowerCase();
+        if(text.includes(query)){
+          itemHasMatch = true;
+          matchCount += highlightText(block, query) ? 1 : 0;
+        }
+      });
+
+      // also catch standard-card names
+      item.querySelectorAll('.standard-card .name').forEach(block => {
+        const text = block.textContent.toLowerCase();
+        if(text.includes(query)){
+          itemHasMatch = true;
+          highlightText(block, query);
+        }
+      });
+
+      item.classList.toggle('is-search-hidden', !itemHasMatch);
+
+      if(itemHasMatch){
+        // auto-expand to reveal matches
+        const header = item.querySelector(':scope > .accordion-header');
+        const content = item.querySelector(':scope > .accordion-content');
+        if(header && !header.classList.contains('active')){
+          header.classList.add('active');
+          content.style.maxHeight = content.scrollHeight + 'px';
+        }
+        item.querySelectorAll('.sub-accordion').forEach(sub => {
+          const subText = sub.textContent.toLowerCase();
+          if(subText.includes(query)){
+            const subHeader = sub.querySelector('.sub-accordion-header');
+            const subContent = sub.querySelector('.sub-accordion-content');
+            if(subHeader && !subHeader.classList.contains('active')){
+              subHeader.classList.add('active');
+              subContent.style.maxHeight = subContent.scrollHeight + 'px';
+            }
+            sub.classList.remove('is-search-hidden');
+          } else if (leafSelectors.length) {
+            // hide sub-accordions with zero matching leaves
+            const hasVisibleLeaf = sub.querySelectorAll('.indicator:not(.is-search-hidden), tbody tr:not(.is-search-hidden)').length > 0;
+            sub.classList.toggle('is-search-hidden', !hasVisibleLeaf);
+          }
+        });
+        // expand parent accordion-content height again after sub toggles
+        if(content){
+          setTimeout(() => { content.style.maxHeight = content.scrollHeight + 'px'; }, 50);
+        }
+      }
+    });
+
+    const visibleCount = activeSection.querySelectorAll(':scope > .accordion-item:not(.is-search-hidden)').length;
+    if(visibleCount === 0){
+      const noResults = document.createElement('div');
+      noResults.className = 'no-results';
+      noResults.innerHTML = '<div class="ill">🔍</div><p>لا توجد نتائج مطابقة لـ"' + rawQuery.trim() + '"</p>';
+      activeSection.appendChild(noResults);
+      searchCount.innerHTML = 'لا توجد نتائج';
+    } else {
+      searchCount.innerHTML = '<strong>' + visibleCount + '</strong> نتيجة من أصل ' + topItems.length;
+    }
+  }
+
+  /* ============ Init ============ */
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.accordion-item').forEach((item, index) => {
+      item.style.animationDelay = (index * 0.04) + 's';
+    });
+    renderTOC('institutions');
+    updateActiveTOC();
+  });
+
+  window.addEventListener('resize', () => {
+    document.querySelectorAll('.accordion-content').forEach(content => {
+      if(content.previousElementSibling.classList.contains('active')){
+        content.style.maxHeight = content.scrollHeight + 'px';
+      }
+    });
+    document.querySelectorAll('.sub-accordion-content').forEach(content => {
+      if(content.previousElementSibling.classList.contains('active')){
+        content.style.maxHeight = content.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // run once in case DOMContentLoaded already fired
+  if(document.readyState !== 'loading'){
+    document.querySelectorAll('.accordion-item').forEach((item, index) => {
+      item.style.animationDelay = (index * 0.04) + 's';
+    });
+    renderTOC('institutions');
+  }
+})();
+</script>
+</body>
+</html>
